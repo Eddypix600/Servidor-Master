@@ -1,0 +1,80 @@
+[
+  {
+    "city": "caos",
+    "id": "sports_club",
+    "name": "Atlético do Caos · Clube & Arena",
+    "icon": "🏟️",
+    "kind": "sportsclub",
+    "x": -154,
+    "z": -162,
+    "w": 30,
+    "d": 22,
+    "h": 7,
+    "color": 2450411
+  },
+  {
+    "city": "porto",
+    "id": "sports_club",
+    "name": "União do Porto · Clube & Arena",
+    "icon": "🏟️",
+    "kind": "sportsclub",
+    "x": -34,
+    "z": -34,
+    "w": 30,
+    "d": 22,
+    "h": 7,
+    "color": 2450411
+  },
+  {
+    "city": "serra",
+    "id": "sports_club",
+    "name": "Desportivo da Serra · Clube & Arena",
+    "icon": "🏟️",
+    "kind": "sportsclub",
+    "x": -134,
+    "z": -146,
+    "w": 30,
+    "d": 22,
+    "h": 7,
+    "color": 2450411
+  },
+  {
+    "city": "neon",
+    "id": "n_estadio",
+    "name": "Estádio Neon",
+    "icon": "🏟️",
+    "kind": "stadium",
+    "x": -25,
+    "z": -177,
+    "w": 20,
+    "d": 16,
+    "h": 12,
+    "color": 12891645
+  },
+  {
+    "city": "neon",
+    "id": "n4_estadio",
+    "name": "Arena Titan",
+    "icon": "🏟️",
+    "kind": "stadium",
+    "x": 177,
+    "z": 79.6,
+    "w": 24,
+    "d": 18,
+    "h": 14,
+    "color": 12891645
+  },
+  {
+    "city": "neon",
+    "id": "sports_club",
+    "name": "Neon Clube · Clube & Arena",
+    "icon": "🏟️",
+    "kind": "sportsclub",
+    "x": -178,
+    "z": -26,
+    "w": 30,
+    "d": 22,
+    "h": 7,
+    "color": 2450411
+  }
+]

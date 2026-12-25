@@ -1,0 +1,1 @@
+export const FEMININE_NAMES:string[];export const MASCULINE_NAMES:string[];export const FAMILY_NAMES:string[];export function residentName(seed:string,feminine?:boolean):string;export function knownNameGender(name:string):'f'|'m'|null;

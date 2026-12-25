@@ -1,0 +1,54 @@
+[
+  {
+    "city": "caos",
+    "id": "atelier",
+    "name": "Linha Viva · Moda & Atelier",
+    "icon": "👕",
+    "kind": "clothingstore",
+    "x": 96,
+    "z": -15.4,
+    "w": 10,
+    "d": 8,
+    "h": 5,
+    "color": 12154985
+  },
+  {
+    "city": "porto",
+    "id": "atelier",
+    "name": "Linha Viva · Moda & Atelier",
+    "icon": "👕",
+    "kind": "clothingstore",
+    "x": -84,
+    "z": -124.9,
+    "w": 10,
+    "d": 8,
+    "h": 5,
+    "color": 12154985
+  },
+  {
+    "city": "serra",
+    "id": "atelier",
+    "name": "Linha Viva · Moda & Atelier",
+    "icon": "👕",
+    "kind": "clothingstore",
+    "x": -146,
+    "z": -15.4,
+    "w": 10,
+    "d": 8,
+    "h": 5,
+    "color": 12154985
+  },
+  {
+    "city": "neon",
+    "id": "atelier",
+    "name": "Linha Viva · Moda & Atelier",
+    "icon": "👕",
+    "kind": "clothingstore",
+    "x": 67,
+    "z": -16.4,
+    "w": 10,
+    "d": 8,
+    "h": 5,
+    "color": 12154985
+  }
+]

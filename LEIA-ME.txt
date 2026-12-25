@@ -1,0 +1,17 @@
+URBANIX — SERVIDOR 9.9.9q (servidor principal + KeyServ do criador)
+
+ARRANQUE
+  PC:      INICIAR.bat            (ou: node server.mjs)
+  Termux:  ./iniciar.sh           (ou: PORT=3100 node server.mjs)
+  KeyServ: node keyserv/server.mjs  (painel em http://localhost:8787)
+
+NOVIDADE 9.9.9q — ROUPAS RARAS GOLD + EDITOR CORRIGIDO
+  As peças raras (Coroa, Aura, Matrix...) são agora ROUPAS que se vestem
+  COM a roupa normal — só para quem tem GOLD. O editor de skins abre
+  sempre (se a pré-visualização 3D falhar, dá para editar na mesma).
+
+PAREAMENTO 👑 (só na 1ª vez)
+  1) Arranca este servidor e copia o código 👑 de 6 letras dos logs.
+  2) No painel do KeyServ (Admin → Pareamento): endereço deste servidor + código.
+  3) Admin → Configuração: endereços dos servidores principais (um por linha).
+     Sincronização e revogações GOLD propagam sozinhas.

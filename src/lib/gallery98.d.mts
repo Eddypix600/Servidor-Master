@@ -1,0 +1,11 @@
+export type Photo98 = { id: string; dataUrl: string; w: number; h: number; at: number; city: string; by: string; byName: string; caption: string; free: boolean };
+export const GALLERY_MAX98: number;
+export const GALLERY_SIDE98: number;
+export function newPhoto98(patch: Partial<Photo98> & { dataUrl: string }): Photo98;
+export function addPhoto98(list: Photo98[] | undefined, photo: Photo98): Photo98[];
+export function removePhoto98(list: Photo98[] | undefined, id: string): Photo98[];
+export function canAddPhoto98(list: Photo98[] | undefined): boolean;
+export function galleryBytes98(list: Photo98[] | undefined): number;
+export function galleryMb98(list: Photo98[] | undefined): number;
+export function canUsePhoto98(photo: Photo98 | undefined, playerId: string): boolean;
+export function photoCredit98(photo: Photo98 | undefined, playerId: string): string;

@@ -1,0 +1,1 @@
+export function createMunicipalFlow(layout:any):any;export function civicTicket(w:any,sector:string):any;export function civicCancel(w:any):void;export function civicBegin(w:any,position:any):string;export function civicFinish(w:any):void;export function stepMunicipalFlow(w:any,dt:number,player?:{x:number;z:number},paused?:boolean):void;

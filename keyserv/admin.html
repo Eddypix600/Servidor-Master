@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KeyServ Urbanix · Eddypix600_</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, sans-serif; background: linear-gradient(180deg,#0b1c2d,#050c16); color:#e2e8f0; min-height:100vh; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { display:flex; align-items:center; gap:12px; border-bottom:1px solid #ffffff22; padding-bottom:16px; margin-bottom:20px; }
+  .logo { width:44px; height:44px; display:grid; place-items:center; border-radius:12px; background:#facc15; color:#111; font-size:22px; }
+  h1 { margin:0; font-size:18px; letter-spacing:.12em; }
+  .sub { font-size:11px; color:#94a3b8; }
+  .card { background:#0d1a2bcc; border:1px solid #ffffff1a; border-radius:16px; padding:16px; margin-bottom:16px; }
+  .card h2 { margin:0 0 10px; font-size:14px; color:#fde68a; }
+  label { display:block; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:#cbd5e1; margin:10px 0 4px; }
+  input { width:100%; background:#00000066; border:1px solid #ffffff2a; border-radius:10px; padding:10px 12px; color:#fff; font-size:14px; }
+  button { border:0; border-radius:10px; padding:10px 16px; font-weight:800; font-size:13px; cursor:pointer; }
+  .dourado { background:#facc15; color:#111; width:100%; margin-top:12px; }
+  .mini { background:#334155; color:#e2e8f0; font-size:11px; padding:6px 10px; }
+  .verm { background:#dc2626; color:#fff; font-size:11px; padding:6px 10px; }
+  .codigos { margin-top:10px; display:flex; flex-direction:column; gap:6px; }
+  .codigo { background:#00000055; border:1px dashed #facc1566; border-radius:10px; padding:10px 12px; font-family:ui-monospace,monospace; font-size:15px; color:#fde68a; display:flex; justify-content:space-between; gap:8px; align-items:center; }
+  .codigo small { color:#94a3b8; font-family:inherit; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th { text-align:left; color:#94a3b8; font-size:10px; text-transform:uppercase; padding:6px 4px; border-bottom:1px solid #ffffff22; }
+  td { padding:7px 4px; border-bottom:1px solid #ffffff11; font-family:ui-monospace,monospace; }
+  td.nm { font-family:inherit; }
+  .estado { border-radius:6px; padding:2px 8px; font-size:10px; font-weight:700; }
+  .ok { background:#16a34a33; color:#86efac; }
+  .rev { background:#dc262633; color:#fca5a5; }
+  .livre { background:#33415566; color:#cbd5e1; }
+  .msg { margin-top:10px; font-size:12px; font-weight:700; min-height:16px; }
+  .msg.ok { color:#86efac; } .msg.err { color:#fca5a5; }
+  .linha { display:flex; gap:8px; }
+  .linha > * { flex:1; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo">👑</div>
+    <div>
+      <h1>KEYSERV URBANIX</h1>
+      <div class="sub">Serviço privado de Eddypix600_ · passes GOLD individuais</div>
+    </div>
+  </header>
+
+  <div class="card" id="cardLogin">
+    <h2>🔐 Entrar como criador</h2>
+    <label for="pass">Senha de admin</label>
+    <input id="pass" type="password" placeholder="Senha criada no 1º arranque (ver keyserv/config.json)">
+    <button class="dourado" onclick="entrar()">Entrar</button>
+    <div class="msg" id="msgLogin"></div>
+  </div>
+
+  <div id="area" style="display:none">
+    <div class="card">
+      <h2>✨ Gerar passe GOLD para uma pessoa</h2>
+      <label for="nome">Para quem (nome da pessoa)</label>
+      <input id="nome" placeholder="ex.: Amigo Lucas">
+      <div class="linha">
+        <div><label for="qtd">Quantos</label><input id="qtd" type="number" value="1" min="1" max="20"></div>
+        <div><label for="disp">Aparelhos (anti-partilha)</label><input id="disp" type="number" value="1" min="1" max="5"></div>
+      </div>
+      <label style="display:flex;align-items:center;gap:8px;text-transform:none;font-size:13px;margin-top:12px;"><input id="dono" type="checkbox" style="width:auto"> 👑 É um passe de DONO (só para ti, Eddypix600_ — distintivo 👑 DONO no jogo)</label>
+      <button class="dourado" onclick="gerar()">👑 Gerar passes</button>
+      <div class="msg" id="msgGen"></div>
+      <div class="codigos" id="novos"></div>
+    </div>
+
+    <div class="card">
+      <h2>📋 Todos os passes</h2>
+      <button class="mini" onclick="carregar()">Atualizar</button>
+      <div style="overflow-x:auto; margin-top:8px;"><table id="tab"></table></div>
+    </div>
+
+    <div class="card">
+      <h2>🔗 Parear um servidor principal (uma vez só)</h2>
+      <p style="font-size:11px;color:#94a3b8;margin:4px 0 8px;">SEM variáveis de ambiente! No arranque de cada servidor (Render, VPS, Termux de amigo…) os <b>logs</b> mostram um código 👑. Escreve aqui o endereço + esse código e pareia. A tua chave e o segredo universal (gerados neste aparelho) são instalados lá — depois disso os passes GOLD funcionam nesse servidor para sempre.</p>
+      <label for="servP">Endereço do servidor a parear</label>
+      <input id="servP" placeholder="https://urbanix-xxxx.onrender.com">
+      <label for="codP">Código 👑 dos logs dele (6 caracteres)</label>
+      <input id="codP" placeholder="ex.: K7M2XQ" style="text-transform:uppercase;font-family:ui-monospace,monospace;letter-spacing:.2em;">
+      <button class="dourado" style="background:#16a34a;color:#fff;" onclick="parear()">🔗 Parear servidor</button>
+      <div class="msg" id="msgParear"></div>
+    </div>
+
+    <div class="card">
+      <h2>🔄 Sincronizar passes com TODOS os servidores</h2>
+      <p style="font-size:11px;color:#94a3b8;margin:4px 0 8px;">O Render só recebe <b>hashes</b> — os códigos verdadeiros nunca saem deste aparelho. Os endereços aqui guardados recebem os passes de uma vez.</p>
+      <label for="serv">Endereços dos servidores principais (um por linha — Render, VPS, outra máquina…)</label>
+      <textarea id="serv" rows="3" style="width:100%;background:#00000066;border:1px solid #ffffff2a;border-radius:10px;padding:10px 12px;color:#fff;font-size:13px;font-family:ui-monospace,monospace;resize:vertical;" placeholder="https://urbanix-xxxx.onrender.com&#10;http://192.168.1.5:3100"></textarea>
+      <div class="linha" style="margin-top:12px;">
+        <button class="mini" onclick="guardarConfig()">💾 Guardar</button>
+        <button class="dourado" style="margin-top:0;background:#16a34a;color:#fff;" onclick="sincronizar('enviar')">⬆️ Enviar passes</button>
+        <button class="mini" onclick="sincronizar('puxar')">⬇️ Puxar ligações</button>
+      </div>
+      <button class="mini" style="width:100%;margin-top:8px;background:#0e7490;color:#e0f2fe;" onclick="redeAtualizar()">🌐 Atualizar a rede — consulta todos e distribui o mapa (servidores conhecem-se)</button>
+      <div class="msg" id="msgRede"></div>
+      <div class="msg" id="msgSync"></div>
+    </div>
+  </div>
+</main>
+<script>
+let SENHA = "";
+const $ = (id) => document.getElementById(id);
+const msg = (id, t, ok) => { const e = $(id); e.textContent = t; e.className = "msg " + (ok ? "ok" : "err"); };
+async function api(caminho, corpo) {
+  const r = await fetch(caminho, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pass: SENHA, ...corpo }) });
+  return r.json();
+}
+async function entrar() {
+  SENHA = $("pass").value.trim();
+  const r = await api("/admin/lista");
+  if (r.ok) { $("cardLogin").style.display = "none"; $("area").style.display = "block"; msg("msgLogin", "", true); carregar(); lerConfig(); }
+  else msg("msgLogin", "❌ " + (r.erro ?? "erro"), false);
+}
+async function gerar() {
+  const r = await api("/admin/gerar", { nome: $("nome").value.trim(), qtd: +$("qtd").value, dispositivos: +$("disp").value, dono: $("dono").checked });
+  if (!r.ok) return msg("msgGen", "❌ " + (r.erro ?? "erro"), false);
+  msg("msgGen", `✅ ${r.novos.length} passe(s) criado(s) para "${r.novos[0].para}" — copia agora:`, true);
+  $("novos").innerHTML = r.novos.map(n => `<div class="codigo"><span>${n.codigo}</span><button class="mini" onclick="navigator.clipboard.writeText('${n.codigo}')">copiar</button></div>`).join("");
+  carregar();
+}
+async function carregar() {
+  const r = await api("/admin/lista");
+  if (!r.ok) return;
+  const linhas = r.passes.map(p => {
+    const est = p.revogado ? '<span class="estado rev">REVOGADO</span>' : p.dispositivo ? `<span class="estado ok">ATIVO</span><br><small style="color:#94a3b8">${p.nome ?? "?"} · ${p.ativadoEm ?? ""}</small>` : '<span class="estado livre">LIVRE</span>';
+    const acoes = p.revogado ? "" : `<button class="mini" onclick="reset('${p.codigo}')">desbloquear aparelho</button> <button class="verm" onclick="revogar('${p.codigo}')">revogar</button>`;
+    return `<tr><td>${p.codigo}</td><td class="nm">${p.para}</td><td>${est}</td><td>${acoes}</td></tr>`;
+  });
+  $("tab").innerHTML = `<tr><th>Código</th><th>Para</th><th>Estado</th><th>Ações</th></tr>` + (linhas.join("") || '<tr><td colspan="4" style="color:#64748b">Ainda não há passes.</td></tr>');
+}
+async function revogar(c) { if (!confirm("Revogar " + c + "? A pessoa perde o GOLD na próxima validação.")) return; await api("/admin/revogar", { codigo: c }); carregar(); }
+async function reset(c) { if (!confirm("Desbloquear aparelho de " + c + "? O próximo aparelho a ativar fica com o passe.")) return; await api("/admin/desbloquear", { codigo: c }); carregar(); }
+async function guardarConfig() {
+  const r = await api("/admin/config", { servPrincipal: $("serv").value.trim() });
+  msg("msgSync", r.ok ? "✅ Guardado — podes sincronizar depois a qualquer momento." : "❌ " + (r.erro ?? "erro"), !!r.ok);
+}
+async function parear() {
+  msg("msgParear", "… a parear …", true);
+  const r = await api("/admin/parear", { serv: $("servP").value.trim(), codigo: $("codP").value.trim().toUpperCase() });
+  if (!r.ok) return msg("msgParear", "❌ " + (r.erro ?? "erro"), false);
+  msg("msgParear", `✅ Pareado (${r.pareadoEm})! Agora usa ⬆️ Enviar passes para ativar os passes nesse servidor.`, true);
+  if (!$("serv").value.includes($("servP").value.trim())) { $("serv").value = ($("serv").value.trim() + "\n" + $("servP").value.trim()).trim(); guardarConfig(); }
+}
+async function sincronizar(acao) {
+  msg("msgSync", "… a falar com os servidores principais …", true);
+  const r = await api("/admin/sincronizar", { acao, servPrincipal: $("serv").value.trim(), chaveSync: $("chv").value.trim() });
+  if (!r.ok && !r.resultados) return msg("msgSync", "❌ " + (r.erro ?? "erro"), false);
+  const linhas = (r.resultados ?? []).map(x => `${x.ok ? "✅" : "❌"} ${x.serv.replace(/^https?:\/\//, "")}${x.ok ? (acao === "enviar" ? ` · ${x.total} passe(s)` : ` · ${x.lig} ligação(ões), ${x.rev} revogações`) : " · " + (x.erro ?? "falhou")}`).join("  |  ");
+  msg("msgSync", (r.falhas ? "⚠️ " : "✅ ") + linhas, !r.falhas);
+  carregar();
+}
+async function redeAtualizar() {
+  msg("msgRede", "… a consultar todos os servidores e distribuir o mapa …", true);
+  const r = await api("/admin/rede-atualizar", { servPrincipal: $("serv").value.trim() });
+  if (!r.ok) return msg("msgRede", "❌ " + (r.erro ?? "erro"), false);
+  msg("msgRede", `✅ Rede atualizada: ${r.vivos}/${r.consultados} servidores vivos · ${r.nos} nós no mapa · mapa distribuído a ${r.distribuido}.`, true);
+}
+async function lerConfig() { const r = await api("/admin/lerconfig"); if (r.ok) $("serv").value = r.servPrincipal ?? ""; }
+</script>
+</body>
+</html>

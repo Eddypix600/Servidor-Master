@@ -1,0 +1,1604 @@
+[
+ {
+  "id": "top-0-0",
+  "slot": "top",
+  "style": 0,
+  "tier": 0,
+  "name": "Capuz · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-0-1",
+  "slot": "top",
+  "style": 0,
+  "tier": 1,
+  "name": "Capuz · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-0-2",
+  "slot": "top",
+  "style": 0,
+  "tier": 2,
+  "name": "Capuz · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-1-0",
+  "slot": "top",
+  "style": 1,
+  "tier": 0,
+  "name": "Camisola · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-1-1",
+  "slot": "top",
+  "style": 1,
+  "tier": 1,
+  "name": "Camisola · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-1-2",
+  "slot": "top",
+  "style": 1,
+  "tier": 2,
+  "name": "Camisola · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-2-0",
+  "slot": "top",
+  "style": 2,
+  "tier": 0,
+  "name": "T-shirt · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-2-1",
+  "slot": "top",
+  "style": 2,
+  "tier": 1,
+  "name": "T-shirt · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-2-2",
+  "slot": "top",
+  "style": 2,
+  "tier": 2,
+  "name": "T-shirt · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-3-0",
+  "slot": "top",
+  "style": 3,
+  "tier": 0,
+  "name": "Crop top · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-3-1",
+  "slot": "top",
+  "style": 3,
+  "tier": 1,
+  "name": "Crop top · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-3-2",
+  "slot": "top",
+  "style": 3,
+  "tier": 2,
+  "name": "Crop top · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-4-0",
+  "slot": "top",
+  "style": 4,
+  "tier": 0,
+  "name": "Polo · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-4-1",
+  "slot": "top",
+  "style": 4,
+  "tier": 1,
+  "name": "Polo · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-4-2",
+  "slot": "top",
+  "style": 4,
+  "tier": 2,
+  "name": "Polo · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-5-0",
+  "slot": "top",
+  "style": 5,
+  "tier": 0,
+  "name": "Moletom bicolor · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-5-1",
+  "slot": "top",
+  "style": 5,
+  "tier": 1,
+  "name": "Moletom bicolor · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-5-2",
+  "slot": "top",
+  "style": 5,
+  "tier": 2,
+  "name": "Moletom bicolor · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-6-0",
+  "slot": "top",
+  "style": 6,
+  "tier": 0,
+  "name": "Uniforme policial · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-6-1",
+  "slot": "top",
+  "style": 6,
+  "tier": 1,
+  "name": "Uniforme policial · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-6-2",
+  "slot": "top",
+  "style": 6,
+  "tier": 2,
+  "name": "Uniforme policial · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-7-0",
+  "slot": "top",
+  "style": 7,
+  "tier": 0,
+  "name": "Avental · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-7-1",
+  "slot": "top",
+  "style": 7,
+  "tier": 1,
+  "name": "Avental · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-7-2",
+  "slot": "top",
+  "style": 7,
+  "tier": 2,
+  "name": "Avental · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-8-0",
+  "slot": "top",
+  "style": 8,
+  "tier": 0,
+  "name": "Macacão · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-8-1",
+  "slot": "top",
+  "style": 8,
+  "tier": 1,
+  "name": "Macacão · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-8-2",
+  "slot": "top",
+  "style": 8,
+  "tier": 2,
+  "name": "Macacão · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-9-0",
+  "slot": "top",
+  "style": 9,
+  "tier": 0,
+  "name": "Entregador · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-9-1",
+  "slot": "top",
+  "style": 9,
+  "tier": 1,
+  "name": "Entregador · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-9-2",
+  "slot": "top",
+  "style": 9,
+  "tier": 2,
+  "name": "Entregador · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-10-0",
+  "slot": "top",
+  "style": 10,
+  "tier": 0,
+  "name": "Cardigã · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-10-1",
+  "slot": "top",
+  "style": 10,
+  "tier": 1,
+  "name": "Cardigã · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-10-2",
+  "slot": "top",
+  "style": 10,
+  "tier": 2,
+  "name": "Cardigã · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-11-0",
+  "slot": "top",
+  "style": 11,
+  "tier": 0,
+  "name": "Estudante · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-11-1",
+  "slot": "top",
+  "style": 11,
+  "tier": 1,
+  "name": "Estudante · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-11-2",
+  "slot": "top",
+  "style": 11,
+  "tier": 2,
+  "name": "Estudante · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-12-0",
+  "slot": "top",
+  "style": 12,
+  "tier": 0,
+  "name": "Jaleco · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-12-1",
+  "slot": "top",
+  "style": 12,
+  "tier": 1,
+  "name": "Jaleco · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-12-2",
+  "slot": "top",
+  "style": 12,
+  "tier": 2,
+  "name": "Jaleco · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-13-0",
+  "slot": "top",
+  "style": 13,
+  "tier": 0,
+  "name": "Fato · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-13-1",
+  "slot": "top",
+  "style": 13,
+  "tier": 1,
+  "name": "Fato · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-13-2",
+  "slot": "top",
+  "style": 13,
+  "tier": 2,
+  "name": "Fato · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-14-0",
+  "slot": "top",
+  "style": 14,
+  "tier": 0,
+  "name": "Chef · Essencial",
+  "price": 120,
+  "dye": 20
+ },
+ {
+  "id": "top-14-1",
+  "slot": "top",
+  "style": 14,
+  "tier": 1,
+  "name": "Chef · Superior",
+  "price": 360,
+  "dye": 60
+ },
+ {
+  "id": "top-14-2",
+  "slot": "top",
+  "style": 14,
+  "tier": 2,
+  "name": "Chef · Atelier",
+  "price": 960,
+  "dye": 140
+ },
+ {
+  "id": "top-15-0",
+  "slot": "top",
+  "style": 15,
+  "tier": 0,
+  "name": "Sobretudo · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-15-1",
+  "slot": "top",
+  "style": 15,
+  "tier": 1,
+  "name": "Sobretudo · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-15-2",
+  "slot": "top",
+  "style": 15,
+  "tier": 2,
+  "name": "Sobretudo · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "top-16-0",
+  "slot": "top",
+  "style": 16,
+  "tier": 0,
+  "name": "Capa de herói · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-16-1",
+  "slot": "top",
+  "style": 16,
+  "tier": 1,
+  "name": "Capa de herói · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-16-2",
+  "slot": "top",
+  "style": 16,
+  "tier": 2,
+  "name": "Capa de herói · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "top-17-0",
+  "slot": "top",
+  "style": 17,
+  "tier": 0,
+  "name": "Armadura de placas · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-17-1",
+  "slot": "top",
+  "style": 17,
+  "tier": 1,
+  "name": "Armadura de placas · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-17-2",
+  "slot": "top",
+  "style": 17,
+  "tier": 2,
+  "name": "Armadura de placas · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "top-18-0",
+  "slot": "top",
+  "style": 18,
+  "tier": 0,
+  "name": "Blusão de couro · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-18-1",
+  "slot": "top",
+  "style": 18,
+  "tier": 1,
+  "name": "Blusão de couro · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-18-2",
+  "slot": "top",
+  "style": 18,
+  "tier": 2,
+  "name": "Blusão de couro · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "top-19-0",
+  "slot": "top",
+  "style": 19,
+  "tier": 0,
+  "name": "Túnica de mercador · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-19-1",
+  "slot": "top",
+  "style": 19,
+  "tier": 1,
+  "name": "Túnica de mercador · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-19-2",
+  "slot": "top",
+  "style": 19,
+  "tier": 2,
+  "name": "Túnica de mercador · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "top-20-0",
+  "slot": "top",
+  "style": 20,
+  "tier": 0,
+  "name": "Fato espacial · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-20-1",
+  "slot": "top",
+  "style": 20,
+  "tier": 1,
+  "name": "Fato espacial · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-20-2",
+  "slot": "top",
+  "style": 20,
+  "tier": 2,
+  "name": "Fato espacial · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "top-21-0",
+  "slot": "top",
+  "style": 21,
+  "tier": 0,
+  "name": "Fato de mergulhador · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-21-1",
+  "slot": "top",
+  "style": 21,
+  "tier": 1,
+  "name": "Fato de mergulhador · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-21-2",
+  "slot": "top",
+  "style": 21,
+  "tier": 2,
+  "name": "Fato de mergulhador · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "top-22-0",
+  "slot": "top",
+  "style": 22,
+  "tier": 0,
+  "name": "Roupão de combate · Essencial",
+  "price": 2400,
+  "dye": 300
+ },
+ {
+  "id": "top-22-1",
+  "slot": "top",
+  "style": 22,
+  "tier": 1,
+  "name": "Roupão de combate · Superior",
+  "price": 5600,
+  "dye": 700
+ },
+ {
+  "id": "top-22-2",
+  "slot": "top",
+  "style": 22,
+  "tier": 2,
+  "name": "Roupão de combate · Atelier",
+  "price": 12000,
+  "dye": 1500
+ },
+ {
+  "id": "bottom-0-0",
+  "slot": "bottom",
+  "style": 0,
+  "tier": 0,
+  "name": "Calças retas · Essencial",
+  "price": 100,
+  "dye": 20
+ },
+ {
+  "id": "bottom-0-1",
+  "slot": "bottom",
+  "style": 0,
+  "tier": 1,
+  "name": "Calças retas · Superior",
+  "price": 300,
+  "dye": 60
+ },
+ {
+  "id": "bottom-0-2",
+  "slot": "bottom",
+  "style": 0,
+  "tier": 2,
+  "name": "Calças retas · Atelier",
+  "price": 800,
+  "dye": 140
+ },
+ {
+  "id": "bottom-1-0",
+  "slot": "bottom",
+  "style": 1,
+  "tier": 0,
+  "name": "Calças largas · Essencial",
+  "price": 100,
+  "dye": 20
+ },
+ {
+  "id": "bottom-1-1",
+  "slot": "bottom",
+  "style": 1,
+  "tier": 1,
+  "name": "Calças largas · Superior",
+  "price": 300,
+  "dye": 60
+ },
+ {
+  "id": "bottom-1-2",
+  "slot": "bottom",
+  "style": 1,
+  "tier": 2,
+  "name": "Calças largas · Atelier",
+  "price": 800,
+  "dye": 140
+ },
+ {
+  "id": "bottom-2-0",
+  "slot": "bottom",
+  "style": 2,
+  "tier": 0,
+  "name": "Calções · Essencial",
+  "price": 100,
+  "dye": 20
+ },
+ {
+  "id": "bottom-2-1",
+  "slot": "bottom",
+  "style": 2,
+  "tier": 1,
+  "name": "Calções · Superior",
+  "price": 300,
+  "dye": 60
+ },
+ {
+  "id": "bottom-2-2",
+  "slot": "bottom",
+  "style": 2,
+  "tier": 2,
+  "name": "Calções · Atelier",
+  "price": 800,
+  "dye": 140
+ },
+ {
+  "id": "bottom-3-0",
+  "slot": "bottom",
+  "style": 3,
+  "tier": 0,
+  "name": "Saia · Essencial",
+  "price": 100,
+  "dye": 20
+ },
+ {
+  "id": "bottom-3-1",
+  "slot": "bottom",
+  "style": 3,
+  "tier": 1,
+  "name": "Saia · Superior",
+  "price": 300,
+  "dye": 60
+ },
+ {
+  "id": "bottom-3-2",
+  "slot": "bottom",
+  "style": 3,
+  "tier": 2,
+  "name": "Saia · Atelier",
+  "price": 800,
+  "dye": 140
+ },
+ {
+  "id": "shoes-0-0",
+  "slot": "shoes",
+  "style": 0,
+  "tier": 0,
+  "name": "Sapatilhas · Essencial",
+  "price": 90,
+  "dye": 20
+ },
+ {
+  "id": "shoes-0-1",
+  "slot": "shoes",
+  "style": 0,
+  "tier": 1,
+  "name": "Sapatilhas · Superior",
+  "price": 270,
+  "dye": 60
+ },
+ {
+  "id": "shoes-0-2",
+  "slot": "shoes",
+  "style": 0,
+  "tier": 2,
+  "name": "Sapatilhas · Atelier",
+  "price": 720,
+  "dye": 140
+ },
+ {
+  "id": "shoes-1-0",
+  "slot": "shoes",
+  "style": 1,
+  "tier": 0,
+  "name": "Botas · Essencial",
+  "price": 90,
+  "dye": 20
+ },
+ {
+  "id": "shoes-1-1",
+  "slot": "shoes",
+  "style": 1,
+  "tier": 1,
+  "name": "Botas · Superior",
+  "price": 270,
+  "dye": 60
+ },
+ {
+  "id": "shoes-1-2",
+  "slot": "shoes",
+  "style": 1,
+  "tier": 2,
+  "name": "Botas · Atelier",
+  "price": 720,
+  "dye": 140
+ },
+ {
+  "id": "shoes-2-0",
+  "slot": "shoes",
+  "style": 2,
+  "tier": 0,
+  "name": "Sapatos clássicos · Essencial",
+  "price": 90,
+  "dye": 20
+ },
+ {
+  "id": "shoes-2-1",
+  "slot": "shoes",
+  "style": 2,
+  "tier": 1,
+  "name": "Sapatos clássicos · Superior",
+  "price": 270,
+  "dye": 60
+ },
+ {
+  "id": "shoes-2-2",
+  "slot": "shoes",
+  "style": 2,
+  "tier": 2,
+  "name": "Sapatos clássicos · Atelier",
+  "price": 720,
+  "dye": 140
+ },
+ {
+  "id": "shoes-3-0",
+  "slot": "shoes",
+  "style": 3,
+  "tier": 0,
+  "name": "Cano alto · Essencial",
+  "price": 90,
+  "dye": 20
+ },
+ {
+  "id": "shoes-3-1",
+  "slot": "shoes",
+  "style": 3,
+  "tier": 1,
+  "name": "Cano alto · Superior",
+  "price": 270,
+  "dye": 60
+ },
+ {
+  "id": "shoes-3-2",
+  "slot": "shoes",
+  "style": 3,
+  "tier": 2,
+  "name": "Cano alto · Atelier",
+  "price": 720,
+  "dye": 140
+ },
+ {
+  "id": "hat-0-0",
+  "slot": "hat",
+  "style": 0,
+  "tier": 0,
+  "name": "Sem chapéu · Essencial",
+  "price": 0,
+  "dye": 0
+ },
+ {
+  "id": "hat-1-0",
+  "slot": "hat",
+  "style": 1,
+  "tier": 0,
+  "name": "Boné · Essencial",
+  "price": 60,
+  "dye": 20
+ },
+ {
+  "id": "hat-1-1",
+  "slot": "hat",
+  "style": 1,
+  "tier": 1,
+  "name": "Boné · Superior",
+  "price": 180,
+  "dye": 60
+ },
+ {
+  "id": "hat-1-2",
+  "slot": "hat",
+  "style": 1,
+  "tier": 2,
+  "name": "Boné · Atelier",
+  "price": 480,
+  "dye": 140
+ },
+ {
+  "id": "hat-2-0",
+  "slot": "hat",
+  "style": 2,
+  "tier": 0,
+  "name": "Boné invertido · Essencial",
+  "price": 60,
+  "dye": 20
+ },
+ {
+  "id": "hat-2-1",
+  "slot": "hat",
+  "style": 2,
+  "tier": 1,
+  "name": "Boné invertido · Superior",
+  "price": 180,
+  "dye": 60
+ },
+ {
+  "id": "hat-2-2",
+  "slot": "hat",
+  "style": 2,
+  "tier": 2,
+  "name": "Boné invertido · Atelier",
+  "price": 480,
+  "dye": 140
+ },
+ {
+  "id": "hat-3-0",
+  "slot": "hat",
+  "style": 3,
+  "tier": 0,
+  "name": "Gorro · Essencial",
+  "price": 60,
+  "dye": 20
+ },
+ {
+  "id": "hat-3-1",
+  "slot": "hat",
+  "style": 3,
+  "tier": 1,
+  "name": "Gorro · Superior",
+  "price": 180,
+  "dye": 60
+ },
+ {
+  "id": "hat-3-2",
+  "slot": "hat",
+  "style": 3,
+  "tier": 2,
+  "name": "Gorro · Atelier",
+  "price": 480,
+  "dye": 140
+ },
+ {
+  "id": "hat-4-0",
+  "slot": "hat",
+  "style": 4,
+  "tier": 0,
+  "name": "Quepe · Essencial",
+  "price": 60,
+  "dye": 20
+ },
+ {
+  "id": "hat-4-1",
+  "slot": "hat",
+  "style": 4,
+  "tier": 1,
+  "name": "Quepe · Superior",
+  "price": 180,
+  "dye": 60
+ },
+ {
+  "id": "hat-4-2",
+  "slot": "hat",
+  "style": 4,
+  "tier": 2,
+  "name": "Quepe · Atelier",
+  "price": 480,
+  "dye": 140
+ },
+ {
+  "id": "hat-5-0",
+  "slot": "hat",
+  "style": 5,
+  "tier": 0,
+  "name": "Capacete · Essencial",
+  "price": 60,
+  "dye": 20
+ },
+ {
+  "id": "hat-5-1",
+  "slot": "hat",
+  "style": 5,
+  "tier": 1,
+  "name": "Capacete · Superior",
+  "price": 180,
+  "dye": 60
+ },
+ {
+  "id": "hat-5-2",
+  "slot": "hat",
+  "style": 5,
+  "tier": 2,
+  "name": "Capacete · Atelier",
+  "price": 480,
+  "dye": 140
+ },
+ {
+  "id": "hat-6-0",
+  "slot": "hat",
+  "style": 6,
+  "tier": 0,
+  "name": "Chapéu de chef · Essencial",
+  "price": 60,
+  "dye": 20
+ },
+ {
+  "id": "hat-6-1",
+  "slot": "hat",
+  "style": 6,
+  "tier": 1,
+  "name": "Chapéu de chef · Superior",
+  "price": 180,
+  "dye": 60
+ },
+ {
+  "id": "hat-6-2",
+  "slot": "hat",
+  "style": 6,
+  "tier": 2,
+  "name": "Chapéu de chef · Atelier",
+  "price": 480,
+  "dye": 140
+ },
+ {
+  "id": "hat-7-0",
+  "slot": "hat",
+  "style": 7,
+  "tier": 0,
+  "name": "Chapéu de palha · Essencial",
+  "price": 60,
+  "dye": 20
+ },
+ {
+  "id": "hat-7-1",
+  "slot": "hat",
+  "style": 7,
+  "tier": 1,
+  "name": "Chapéu de palha · Superior",
+  "price": 180,
+  "dye": 60
+ },
+ {
+  "id": "hat-7-2",
+  "slot": "hat",
+  "style": 7,
+  "tier": 2,
+  "name": "Chapéu de palha · Atelier",
+  "price": 480,
+  "dye": 140
+ },
+ {
+  "id": "accessory-0-0",
+  "slot": "accessory",
+  "style": 0,
+  "tier": 0,
+  "name": "Nenhum · Essencial",
+  "price": 0,
+  "dye": 0
+ },
+ {
+  "id": "accessory-0-1",
+  "slot": "accessory",
+  "style": 0,
+  "tier": 1,
+  "name": "Nenhum · Superior",
+  "price": 0,
+  "dye": 0
+ },
+ {
+  "id": "accessory-0-2",
+  "slot": "accessory",
+  "style": 0,
+  "tier": 2,
+  "name": "Nenhum · Atelier",
+  "price": 0,
+  "dye": 0
+ },
+ {
+  "id": "accessory-1-0",
+  "slot": "accessory",
+  "style": 1,
+  "tier": 0,
+  "name": "Óculos de sol · Essencial",
+  "price": 80,
+  "dye": 0
+ },
+ {
+  "id": "accessory-1-1",
+  "slot": "accessory",
+  "style": 1,
+  "tier": 1,
+  "name": "Óculos de sol · Superior",
+  "price": 240,
+  "dye": 0
+ },
+ {
+  "id": "accessory-1-2",
+  "slot": "accessory",
+  "style": 1,
+  "tier": 2,
+  "name": "Óculos de sol · Atelier",
+  "price": 640,
+  "dye": 0
+ },
+ {
+  "id": "accessory-2-0",
+  "slot": "accessory",
+  "style": 2,
+  "tier": 0,
+  "name": "Óculos · Essencial",
+  "price": 80,
+  "dye": 0
+ },
+ {
+  "id": "accessory-2-1",
+  "slot": "accessory",
+  "style": 2,
+  "tier": 1,
+  "name": "Óculos · Superior",
+  "price": 240,
+  "dye": 0
+ },
+ {
+  "id": "accessory-2-2",
+  "slot": "accessory",
+  "style": 2,
+  "tier": 2,
+  "name": "Óculos · Atelier",
+  "price": 640,
+  "dye": 0
+ },
+ {
+  "id": "accessory-3-0",
+  "slot": "accessory",
+  "style": 3,
+  "tier": 0,
+  "name": "Relógio · Essencial",
+  "price": 80,
+  "dye": 0
+ },
+ {
+  "id": "accessory-3-1",
+  "slot": "accessory",
+  "style": 3,
+  "tier": 1,
+  "name": "Relógio · Superior",
+  "price": 240,
+  "dye": 0
+ },
+ {
+  "id": "accessory-3-2",
+  "slot": "accessory",
+  "style": 3,
+  "tier": 2,
+  "name": "Relógio · Atelier",
+  "price": 640,
+  "dye": 0
+ },
+ {
+  "id": "accessory-4-0",
+  "slot": "accessory",
+  "style": 4,
+  "tier": 0,
+  "name": "Brincos · Essencial",
+  "price": 80,
+  "dye": 0
+ },
+ {
+  "id": "accessory-4-1",
+  "slot": "accessory",
+  "style": 4,
+  "tier": 1,
+  "name": "Brincos · Superior",
+  "price": 240,
+  "dye": 0
+ },
+ {
+  "id": "accessory-4-2",
+  "slot": "accessory",
+  "style": 4,
+  "tier": 2,
+  "name": "Brincos · Atelier",
+  "price": 640,
+  "dye": 0
+ },
+ {
+  "id": "accessory-5-0",
+  "slot": "accessory",
+  "style": 5,
+  "tier": 0,
+  "name": "Argolas · Essencial",
+  "price": 90,
+  "dye": 0
+ },
+ {
+  "id": "accessory-5-1",
+  "slot": "accessory",
+  "style": 5,
+  "tier": 1,
+  "name": "Argolas · Superior",
+  "price": 270,
+  "dye": 0
+ },
+ {
+  "id": "accessory-5-2",
+  "slot": "accessory",
+  "style": 5,
+  "tier": 2,
+  "name": "Argolas · Atelier",
+  "price": 720,
+  "dye": 0
+ },
+ {
+  "id": "accessory-6-0",
+  "slot": "accessory",
+  "style": 6,
+  "tier": 0,
+  "name": "Corrente · Essencial",
+  "price": 120,
+  "dye": 0
+ },
+ {
+  "id": "accessory-6-1",
+  "slot": "accessory",
+  "style": 6,
+  "tier": 1,
+  "name": "Corrente · Superior",
+  "price": 360,
+  "dye": 0
+ },
+ {
+  "id": "accessory-6-2",
+  "slot": "accessory",
+  "style": 6,
+  "tier": 2,
+  "name": "Corrente · Atelier",
+  "price": 960,
+  "dye": 0
+ },
+ {
+  "id": "accessory-7-0",
+  "slot": "accessory",
+  "style": 7,
+  "tier": 0,
+  "name": "Medalha · Essencial",
+  "price": 150,
+  "dye": 0
+ },
+ {
+  "id": "accessory-7-1",
+  "slot": "accessory",
+  "style": 7,
+  "tier": 1,
+  "name": "Medalha · Superior",
+  "price": 450,
+  "dye": 0
+ },
+ {
+  "id": "accessory-7-2",
+  "slot": "accessory",
+  "style": 7,
+  "tier": 2,
+  "name": "Medalha · Atelier",
+  "price": 1200,
+  "dye": 0
+ },
+ {
+  "id": "accessory-8-0",
+  "slot": "accessory",
+  "style": 8,
+  "tier": 0,
+  "name": "Cachecol · Essencial",
+  "price": 100,
+  "dye": 0
+ },
+ {
+  "id": "accessory-8-1",
+  "slot": "accessory",
+  "style": 8,
+  "tier": 1,
+  "name": "Cachecol · Superior",
+  "price": 300,
+  "dye": 0
+ },
+ {
+  "id": "accessory-8-2",
+  "slot": "accessory",
+  "style": 8,
+  "tier": 2,
+  "name": "Cachecol · Atelier",
+  "price": 800,
+  "dye": 0
+ },
+ {
+  "id": "accessory-9-0",
+  "slot": "accessory",
+  "style": 9,
+  "tier": 0,
+  "name": "Auscultadores · Essencial",
+  "price": 220,
+  "dye": 0
+ },
+ {
+  "id": "accessory-9-1",
+  "slot": "accessory",
+  "style": 9,
+  "tier": 1,
+  "name": "Auscultadores · Superior",
+  "price": 660,
+  "dye": 0
+ },
+ {
+  "id": "accessory-9-2",
+  "slot": "accessory",
+  "style": 9,
+  "tier": 2,
+  "name": "Auscultadores · Atelier",
+  "price": 1760,
+  "dye": 0
+ },
+ {
+  "id": "accessory-10-0",
+  "slot": "accessory",
+  "style": 10,
+  "tier": 0,
+  "name": "Coroa · Essencial",
+  "price": 900,
+  "dye": 0
+ },
+ {
+  "id": "accessory-10-1",
+  "slot": "accessory",
+  "style": 10,
+  "tier": 1,
+  "name": "Coroa · Superior",
+  "price": 2700,
+  "dye": 0
+ },
+ {
+  "id": "accessory-10-2",
+  "slot": "accessory",
+  "style": 10,
+  "tier": 2,
+  "name": "Coroa · Atelier",
+  "price": 7200,
+  "dye": 0
+ },
+ {
+  "id": "accessory-11-0",
+  "slot": "accessory",
+  "style": 11,
+  "tier": 0,
+  "name": "Bandana · Essencial",
+  "price": 70,
+  "dye": 0
+ },
+ {
+  "id": "accessory-11-1",
+  "slot": "accessory",
+  "style": 11,
+  "tier": 1,
+  "name": "Bandana · Superior",
+  "price": 210,
+  "dye": 0
+ },
+ {
+  "id": "accessory-11-2",
+  "slot": "accessory",
+  "style": 11,
+  "tier": 2,
+  "name": "Bandana · Atelier",
+  "price": 560,
+  "dye": 0
+ },
+ {
+  "id": "accessory-12-0",
+  "slot": "accessory",
+  "style": 12,
+  "tier": 0,
+  "name": "Monóculo · Essencial",
+  "price": 180,
+  "dye": 0
+ },
+ {
+  "id": "accessory-12-1",
+  "slot": "accessory",
+  "style": 12,
+  "tier": 1,
+  "name": "Monóculo · Superior",
+  "price": 540,
+  "dye": 0
+ },
+ {
+  "id": "accessory-12-2",
+  "slot": "accessory",
+  "style": 12,
+  "tier": 2,
+  "name": "Monóculo · Atelier",
+  "price": 1440,
+  "dye": 0
+ },
+ {
+  "id": "accessory-13-0",
+  "slot": "accessory",
+  "style": 13,
+  "tier": 0,
+  "name": "Aviadores · Essencial",
+  "price": 160,
+  "dye": 0
+ },
+ {
+  "id": "accessory-13-1",
+  "slot": "accessory",
+  "style": 13,
+  "tier": 1,
+  "name": "Aviadores · Superior",
+  "price": 480,
+  "dye": 0
+ },
+ {
+  "id": "accessory-13-2",
+  "slot": "accessory",
+  "style": 13,
+  "tier": 2,
+  "name": "Aviadores · Atelier",
+  "price": 1280,
+  "dye": 0
+ },
+ {
+  "id": "accessory-14-0",
+  "slot": "accessory",
+  "style": 14,
+  "tier": 0,
+  "name": "Piercing · Essencial",
+  "price": 50,
+  "dye": 0
+ },
+ {
+  "id": "accessory-14-1",
+  "slot": "accessory",
+  "style": 14,
+  "tier": 1,
+  "name": "Piercing · Superior",
+  "price": 150,
+  "dye": 0
+ },
+ {
+  "id": "accessory-14-2",
+  "slot": "accessory",
+  "style": 14,
+  "tier": 2,
+  "name": "Piercing · Atelier",
+  "price": 400,
+  "dye": 0
+ },
+ {
+  "id": "accessory-15-0",
+  "slot": "accessory",
+  "style": 15,
+  "tier": 0,
+  "name": "Laço · Essencial",
+  "price": 90,
+  "dye": 0
+ },
+ {
+  "id": "accessory-15-1",
+  "slot": "accessory",
+  "style": 15,
+  "tier": 1,
+  "name": "Laço · Superior",
+  "price": 270,
+  "dye": 0
+ },
+ {
+  "id": "accessory-15-2",
+  "slot": "accessory",
+  "style": 15,
+  "tier": 2,
+  "name": "Laço · Atelier",
+  "price": 720,
+  "dye": 0
+ },
+ {
+  "id": "accessory-16-0",
+  "slot": "accessory",
+  "style": 16,
+  "tier": 0,
+  "name": "Cinto de ferramentas · Essencial",
+  "price": 200,
+  "dye": 0
+ },
+ {
+  "id": "accessory-16-1",
+  "slot": "accessory",
+  "style": 16,
+  "tier": 1,
+  "name": "Cinto de ferramentas · Superior",
+  "price": 600,
+  "dye": 0
+ },
+ {
+  "id": "accessory-16-2",
+  "slot": "accessory",
+  "style": 16,
+  "tier": 2,
+  "name": "Cinto de ferramentas · Atelier",
+  "price": 1600,
+  "dye": 0
+ },
+ {
+  "id": "accessory-17-0",
+  "slot": "accessory",
+  "style": 17,
+  "tier": 0,
+  "name": "Bolsa a tiracolo · Essencial",
+  "price": 260,
+  "dye": 0
+ },
+ {
+  "id": "accessory-17-1",
+  "slot": "accessory",
+  "style": 17,
+  "tier": 1,
+  "name": "Bolsa a tiracolo · Superior",
+  "price": 780,
+  "dye": 0
+ },
+ {
+  "id": "accessory-17-2",
+  "slot": "accessory",
+  "style": 17,
+  "tier": 2,
+  "name": "Bolsa a tiracolo · Atelier",
+  "price": 2080,
+  "dye": 0
+ },
+ {
+  "id": "accessory-18-0",
+  "slot": "accessory",
+  "style": 18,
+  "tier": 0,
+  "name": "Anel · Essencial",
+  "price": 110,
+  "dye": 0
+ },
+ {
+  "id": "accessory-18-1",
+  "slot": "accessory",
+  "style": 18,
+  "tier": 1,
+  "name": "Anel · Superior",
+  "price": 330,
+  "dye": 0
+ },
+ {
+  "id": "accessory-18-2",
+  "slot": "accessory",
+  "style": 18,
+  "tier": 2,
+  "name": "Anel · Atelier",
+  "price": 880,
+  "dye": 0
+ },
+ {
+  "id": "accessory-19-0",
+  "slot": "accessory",
+  "style": 19,
+  "tier": 0,
+  "name": "Luvas · Essencial",
+  "price": 130,
+  "dye": 0
+ },
+ {
+  "id": "accessory-19-1",
+  "slot": "accessory",
+  "style": 19,
+  "tier": 1,
+  "name": "Luvas · Superior",
+  "price": 390,
+  "dye": 0
+ },
+ {
+  "id": "accessory-19-2",
+  "slot": "accessory",
+  "style": 19,
+  "tier": 2,
+  "name": "Luvas · Atelier",
+  "price": 1040,
+  "dye": 0
+ },
+ {
+  "id": "accessory-20-0",
+  "slot": "accessory",
+  "style": 20,
+  "tier": 0,
+  "name": "Máscara · Essencial",
+  "price": 240,
+  "dye": 0
+ },
+ {
+  "id": "accessory-20-1",
+  "slot": "accessory",
+  "style": 20,
+  "tier": 1,
+  "name": "Máscara · Superior",
+  "price": 720,
+  "dye": 0
+ },
+ {
+  "id": "accessory-20-2",
+  "slot": "accessory",
+  "style": 20,
+  "tier": 2,
+  "name": "Máscara · Atelier",
+  "price": 1920,
+  "dye": 0
+ }
+]

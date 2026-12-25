@@ -1,0 +1,1 @@
+export function createCityVisitLedger():{claim(placeId:string,candidates:any[],now?:number):any;has(id:string):boolean;place(id:string):string|undefined;release(id:string,placeId:string,now?:number):boolean;ids(placeId:string):string[]};

@@ -1,0 +1,2 @@
+// Geometry shared by public presence/navigation and the physical sports hall.
+export function sportsRoom77(){const obstacles=[{x:-17.7,z:0,w:.35,d:38},{x:17.7,z:0,w:.35,d:38},{x:0,z:-19,w:36,d:.35},{x:-11.5,z:19,w:13,d:.35},{x:11.5,z:19,w:13,d:.35},{x:-12,z:4,w:3.5,d:1.4},{x:-13,z:-1,w:4,d:.3},{x:-14.2,z:1,w:.12,d:.12},{x:-9.8,z:1,w:.12,d:.12}];for(let r=0;r<3;r++)obstacles.push({x:12+r*1.5,z:-4,w:4,d:22});return{cols:18,rows:19,doorCol:8.5,items:[],obstacles,entry:{x:0,z:15},cell:2};}

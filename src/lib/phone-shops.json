@@ -1,0 +1,54 @@
+[
+  {
+    "city": "caos",
+    "id": "wytel",
+    "name": "WyTel · Telefones & NET",
+    "icon": "📱",
+    "kind": "phonestore",
+    "x": -32,
+    "z": -133.9,
+    "w": 9,
+    "d": 7,
+    "h": 5,
+    "color": 440020
+  },
+  {
+    "city": "porto",
+    "id": "wytel",
+    "name": "WyTel · Telefones & NET",
+    "icon": "📱",
+    "kind": "phonestore",
+    "x": -84,
+    "z": -74.4,
+    "w": 9,
+    "d": 7,
+    "h": 5,
+    "color": 440020
+  },
+  {
+    "city": "serra",
+    "id": "wytel",
+    "name": "WyTel · Telefones & NET",
+    "icon": "📱",
+    "kind": "phonestore",
+    "x": -162,
+    "z": -73.9,
+    "w": 9,
+    "d": 7,
+    "h": 5,
+    "color": 440020
+  },
+  {
+    "city": "neon",
+    "id": "wytel",
+    "name": "WyTel · Telefones & NET",
+    "icon": "📱",
+    "kind": "phonestore",
+    "x": 116,
+    "z": -114.9,
+    "w": 9,
+    "d": 7,
+    "h": 5,
+    "color": 440020
+  }
+]

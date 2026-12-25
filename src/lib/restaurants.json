@@ -1,0 +1,2772 @@
+[
+  {
+    "id": "restaurante",
+    "name": "Restaurante Sabor",
+    "city": "caos",
+    "style": "family",
+    "owned": false
+  },
+  {
+    "id": "p_restaurante",
+    "name": "Taberna do Mar",
+    "city": "porto",
+    "style": "sea",
+    "owned": false
+  },
+  {
+    "id": "n_restaurante",
+    "name": "Restaurante Estrela",
+    "city": "neon",
+    "style": "fine",
+    "owned": false
+  },
+  {
+    "id": "c2_restaurante",
+    "name": "Cantina do Operário",
+    "city": "caos",
+    "style": "canteen",
+    "owned": false
+  },
+  {
+    "id": "c3_restaurante",
+    "name": "Pizzaria Bella",
+    "city": "caos",
+    "style": "pizza",
+    "owned": false
+  },
+  {
+    "id": "c4_restaurante",
+    "name": "Restaurante Vista Alta",
+    "city": "caos",
+    "style": "fine",
+    "owned": false
+  },
+  {
+    "id": "p2_restaurante",
+    "name": "Tasca do Pescador",
+    "city": "porto",
+    "style": "sea",
+    "owned": false
+  },
+  {
+    "id": "p3_restaurante",
+    "name": "Cantina do Estivador",
+    "city": "porto",
+    "style": "canteen",
+    "owned": false
+  },
+  {
+    "id": "p4_restaurante",
+    "name": "Marisqueira do Cais",
+    "city": "porto",
+    "style": "sea",
+    "owned": false
+  },
+  {
+    "id": "s2_restaurante",
+    "name": "Tasca do Mineiro",
+    "city": "serra",
+    "style": "rustic",
+    "owned": false
+  },
+  {
+    "id": "s3_restaurante",
+    "name": "Restaurante Lenha",
+    "city": "serra",
+    "style": "rustic",
+    "owned": false
+  },
+  {
+    "id": "s4_restaurante",
+    "name": "Chalé do Queijo",
+    "city": "serra",
+    "style": "rustic",
+    "owned": false
+  },
+  {
+    "id": "n2_restaurante",
+    "name": "Sky Dining",
+    "city": "neon",
+    "style": "fine",
+    "owned": false
+  },
+  {
+    "id": "n3_restaurante",
+    "name": "Ramen Neon",
+    "city": "neon",
+    "style": "ramen",
+    "owned": false
+  },
+  {
+    "id": "n4_restaurante",
+    "name": "Cantina Universitária",
+    "city": "neon",
+    "style": "canteen",
+    "owned": false
+  },
+  {
+    "id": "limonada",
+    "name": "Barraca de Limonada",
+    "city": "caos",
+    "style": "cafe",
+    "owned": true,
+    "menu": [
+      {
+        "id": "limonada_classica",
+        "name": "Limonada clássica",
+        "icon": "🍋",
+        "price": 2,
+        "fx": {
+          "hunger": 8,
+          "fun": 4,
+          "energy": 2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "limonada_gigante",
+        "name": "Limonada gigante",
+        "icon": "🥤",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 5,
+          "energy": 3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "limonada_de_morango",
+        "name": "Limonada de morango",
+        "icon": "🍓",
+        "price": 4,
+        "fx": {
+          "hunger": 9,
+          "fun": 5,
+          "energy": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "limonada_de_hortela",
+        "name": "Limonada de hortelã",
+        "icon": "🌿",
+        "price": 4,
+        "fx": {
+          "hunger": 8,
+          "fun": 5,
+          "energy": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "limonada_rosa",
+        "name": "Limonada rosa",
+        "icon": "🌸",
+        "price": 4,
+        "fx": {
+          "hunger": 8,
+          "fun": 6,
+          "energy": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "limonada_gelada",
+        "name": "Limonada gelada",
+        "icon": "🧊",
+        "price": 4,
+        "fx": {
+          "hunger": 9,
+          "fun": 4,
+          "energy": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sumo_de_laranja",
+        "name": "Sumo de laranja",
+        "icon": "🍊",
+        "price": 4,
+        "fx": {
+          "hunger": 10,
+          "fun": 3,
+          "energy": 2,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sumo_de_maca",
+        "name": "Sumo de maçã",
+        "icon": "🍎",
+        "price": 4,
+        "fx": {
+          "hunger": 10,
+          "fun": 3,
+          "energy": 2,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sumo_de_ananas",
+        "name": "Sumo de ananás",
+        "icon": "🍍",
+        "price": 6,
+        "fx": {
+          "hunger": 11,
+          "fun": 4,
+          "energy": 2,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sumo_de_melancia",
+        "name": "Sumo de melancia",
+        "icon": "🍉",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 4,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sumo_de_uva",
+        "name": "Sumo de uva",
+        "icon": "🍇",
+        "price": 4,
+        "fx": {
+          "hunger": 10,
+          "fun": 3,
+          "energy": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cha_gelado_de_pessego",
+        "name": "Chá gelado de pêssego",
+        "icon": "🍑",
+        "price": 4,
+        "fx": {
+          "hunger": 8,
+          "fun": 3,
+          "energy": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cha_gelado_de_limao",
+        "name": "Chá gelado de limão",
+        "icon": "🫖",
+        "price": 4,
+        "fx": {
+          "hunger": 8,
+          "fun": 3,
+          "energy": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "agua_fresca",
+        "name": "Água fresca",
+        "icon": "💧",
+        "price": 2,
+        "fx": {
+          "hunger": 2,
+          "energy": 3,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "agua_com_gas",
+        "name": "Água com gás",
+        "icon": "🫧",
+        "price": 2,
+        "fx": {
+          "hunger": 2,
+          "fun": 2,
+          "energy": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "batido_de_banana",
+        "name": "Batido de banana",
+        "icon": "🍌",
+        "price": 6,
+        "fx": {
+          "hunger": 18,
+          "fun": 4,
+          "energy": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "batido_de_morango",
+        "name": "Batido de morango",
+        "icon": "🥛",
+        "price": 6,
+        "fx": {
+          "hunger": 16,
+          "fun": 5,
+          "energy": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sorvete_de_limao",
+        "name": "Sorvete de limão",
+        "icon": "🍧",
+        "price": 4,
+        "fx": {
+          "hunger": 6,
+          "fun": 8,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "gelado_de_baunilha",
+        "name": "Gelado de baunilha",
+        "icon": "🍦",
+        "price": 6,
+        "fx": {
+          "hunger": 8,
+          "fun": 9
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "picole_de_fruta",
+        "name": "Picolé de fruta",
+        "icon": "🍡",
+        "price": 2,
+        "fx": {
+          "hunger": 4,
+          "fun": 7
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "smoothie_tropical",
+        "name": "Smoothie tropical",
+        "icon": "🥭",
+        "price": 8,
+        "fx": {
+          "hunger": 16,
+          "fun": 6,
+          "energy": 4,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "biscoito_de_gengibre",
+        "name": "Biscoito de gengibre",
+        "icon": "🍪",
+        "price": 2,
+        "fx": {
+          "hunger": 7,
+          "fun": 3,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bolachas_de_manteiga",
+        "name": "Bolachas de manteiga",
+        "icon": "🥠",
+        "price": 2,
+        "fx": {
+          "hunger": 7,
+          "fun": 3,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "copo_de_gelo_com_xarope",
+        "name": "Copo de gelo com xarope",
+        "icon": "🧃",
+        "price": 2,
+        "fx": {
+          "hunger": 3,
+          "fun": 5,
+          "energy": 1
+        },
+        "category": "Bebidas",
+        "prep": 4
+      }
+    ]
+  },
+  {
+    "id": "foodtruck",
+    "name": "Food Truck",
+    "city": "caos",
+    "style": "canteen",
+    "owned": true,
+    "menu": [
+      {
+        "id": "cachorro_quente",
+        "name": "Cachorro-quente",
+        "icon": "🌭",
+        "price": 6,
+        "fx": {
+          "hunger": 25,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cachorro_duplo",
+        "name": "Cachorro duplo",
+        "icon": "🌭",
+        "price": 10,
+        "fx": {
+          "hunger": 38,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cachorro_com_queijo",
+        "name": "Cachorro com queijo",
+        "icon": "🧀",
+        "price": 8,
+        "fx": {
+          "hunger": 30,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "hamburguer_simples",
+        "name": "Hambúrguer simples",
+        "icon": "🍔",
+        "price": 8,
+        "fx": {
+          "hunger": 32,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cheeseburger",
+        "name": "Cheeseburger",
+        "icon": "🍔",
+        "price": 10,
+        "fx": {
+          "hunger": 36,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "hamburguer_duplo",
+        "name": "Hambúrguer duplo",
+        "icon": "🍔",
+        "price": 16,
+        "fx": {
+          "hunger": 50,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "hamburguer_vegetariano",
+        "name": "Hambúrguer vegetariano",
+        "icon": "🥬",
+        "price": 10,
+        "fx": {
+          "hunger": 30,
+          "fun": 3,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "batata_frita_pequena",
+        "name": "Batata frita pequena",
+        "icon": "🍟",
+        "price": 4,
+        "fx": {
+          "hunger": 14,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "batata_frita_grande",
+        "name": "Batata frita grande",
+        "icon": "🍟",
+        "price": 6,
+        "fx": {
+          "hunger": 22,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "batata_com_cheddar",
+        "name": "Batata com cheddar",
+        "icon": "🧀",
+        "price": 8,
+        "fx": {
+          "hunger": 26,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "nuggets_de_frango",
+        "name": "Nuggets de frango",
+        "icon": "🍗",
+        "price": 8,
+        "fx": {
+          "hunger": 24,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "aneis_de_cebola",
+        "name": "Anéis de cebola",
+        "icon": "🧅",
+        "price": 6,
+        "fx": {
+          "hunger": 16,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "taco_de_carne",
+        "name": "Taco de carne",
+        "icon": "🌮",
+        "price": 8,
+        "fx": {
+          "hunger": 24,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "taco_de_frango",
+        "name": "Taco de frango",
+        "icon": "🌮",
+        "price": 8,
+        "fx": {
+          "hunger": 24,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "burrito",
+        "name": "Burrito",
+        "icon": "🌯",
+        "price": 12,
+        "fx": {
+          "hunger": 40,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "nachos_com_molho",
+        "name": "Nachos com molho",
+        "icon": "🫔",
+        "price": 8,
+        "fx": {
+          "hunger": 22,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "fatia_de_pizza_calabresa",
+        "name": "Fatia de pizza calabresa",
+        "icon": "🍕",
+        "price": 6,
+        "fx": {
+          "hunger": 22,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "fatia_de_pizza_de_queijo",
+        "name": "Fatia de pizza de queijo",
+        "icon": "🍕",
+        "price": 6,
+        "fx": {
+          "hunger": 22,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "kebab",
+        "name": "Kebab",
+        "icon": "🥙",
+        "price": 12,
+        "fx": {
+          "hunger": 42,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "wrap_de_frango",
+        "name": "Wrap de frango",
+        "icon": "🌯",
+        "price": 10,
+        "fx": {
+          "hunger": 34,
+          "fun": 3,
+          "energy": 1,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "salada_pequena",
+        "name": "Salada pequena",
+        "icon": "🥗",
+        "price": 6,
+        "fx": {
+          "hunger": 14,
+          "fun": 1,
+          "energy": 2,
+          "health": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "refrigerante_de_cola",
+        "name": "Refrigerante de cola",
+        "icon": "🥤",
+        "price": 4,
+        "fx": {
+          "hunger": 3,
+          "fun": 4,
+          "energy": 3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "refrigerante_de_laranja",
+        "name": "Refrigerante de laranja",
+        "icon": "🥤",
+        "price": 4,
+        "fx": {
+          "hunger": 3,
+          "fun": 4,
+          "energy": 3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "milkshake_de_chocolate",
+        "name": "Milkshake de chocolate",
+        "icon": "🥛",
+        "price": 8,
+        "fx": {
+          "hunger": 14,
+          "fun": 8,
+          "energy": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "churros_de_rua",
+        "name": "Churros de rua",
+        "icon": "🍩",
+        "price": 6,
+        "fx": {
+          "hunger": 12,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      }
+    ]
+  },
+  {
+    "id": "cafe",
+    "name": "Cafeteria",
+    "city": "caos",
+    "style": "cafe",
+    "owned": true,
+    "menu": [
+      {
+        "id": "cafe_expresso",
+        "name": "Café expresso",
+        "icon": "☕",
+        "price": 2,
+        "fx": {
+          "fun": 2,
+          "energy": 8
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cafe_longo",
+        "name": "Café longo",
+        "icon": "☕",
+        "price": 2,
+        "fx": {
+          "hunger": 1,
+          "fun": 2,
+          "energy": 9
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cappuccino",
+        "name": "Cappuccino",
+        "icon": "☕",
+        "price": 4,
+        "fx": {
+          "hunger": 3,
+          "fun": 4,
+          "energy": 8
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "latte",
+        "name": "Latte",
+        "icon": "🥛",
+        "price": 4,
+        "fx": {
+          "hunger": 4,
+          "fun": 4,
+          "energy": 7
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "mocha",
+        "name": "Mocha",
+        "icon": "🍫",
+        "price": 6,
+        "fx": {
+          "hunger": 5,
+          "fun": 5,
+          "energy": 8
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "macchiato",
+        "name": "Macchiato",
+        "icon": "☕",
+        "price": 4,
+        "fx": {
+          "hunger": 2,
+          "fun": 3,
+          "energy": 8
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "chocolate_quente",
+        "name": "Chocolate quente",
+        "icon": "🍫",
+        "price": 4,
+        "fx": {
+          "hunger": 5,
+          "fun": 6,
+          "energy": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cha_preto",
+        "name": "Chá preto",
+        "icon": "🫖",
+        "price": 2,
+        "fx": {
+          "fun": 3,
+          "energy": 4,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cha_verde",
+        "name": "Chá verde",
+        "icon": "🍵",
+        "price": 2,
+        "fx": {
+          "fun": 3,
+          "energy": 3,
+          "health": 2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cha_de_camomila",
+        "name": "Chá de camomila",
+        "icon": "🌼",
+        "price": 2,
+        "fx": {
+          "fun": 4,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "croissant_simples",
+        "name": "Croissant simples",
+        "icon": "🥐",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 3,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "torrada_com_manteiga",
+        "name": "Torrada com manteiga",
+        "icon": "🍞",
+        "price": 2,
+        "fx": {
+          "hunger": 10,
+          "fun": 2,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sandes_mista",
+        "name": "Sandes mista",
+        "icon": "🥪",
+        "price": 6,
+        "fx": {
+          "hunger": 22,
+          "fun": 2,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "toast_de_abacate",
+        "name": "Toast de abacate",
+        "icon": "🥑",
+        "price": 8,
+        "fx": {
+          "hunger": 20,
+          "fun": 3,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bolo_de_cenoura",
+        "name": "Bolo de cenoura",
+        "icon": "🥕",
+        "price": 4,
+        "fx": {
+          "hunger": 14,
+          "fun": 5,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bolo_de_chocolate",
+        "name": "Bolo de chocolate",
+        "icon": "🍰",
+        "price": 6,
+        "fx": {
+          "hunger": 15,
+          "fun": 7,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cheesecake",
+        "name": "Cheesecake",
+        "icon": "🍰",
+        "price": 8,
+        "fx": {
+          "hunger": 16,
+          "fun": 8,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "muffin_de_mirtilo",
+        "name": "Muffin de mirtilo",
+        "icon": "🧁",
+        "price": 4,
+        "fx": {
+          "hunger": 13,
+          "fun": 5,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "brownie",
+        "name": "Brownie",
+        "icon": "🍫",
+        "price": 6,
+        "fx": {
+          "hunger": 14,
+          "fun": 7,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pastel_de_nata",
+        "name": "Pastel de nata",
+        "icon": "🥧",
+        "price": 2,
+        "fx": {
+          "hunger": 10,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cookie_de_chocolate",
+        "name": "Cookie de chocolate",
+        "icon": "🍪",
+        "price": 2,
+        "fx": {
+          "hunger": 8,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "waffle",
+        "name": "Waffle",
+        "icon": "🧇",
+        "price": 8,
+        "fx": {
+          "hunger": 20,
+          "fun": 6,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "panquecas",
+        "name": "Panquecas",
+        "icon": "🥞",
+        "price": 8,
+        "fx": {
+          "hunger": 22,
+          "fun": 6,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "iogurte_com_granola",
+        "name": "Iogurte com granola",
+        "icon": "🥣",
+        "price": 6,
+        "fx": {
+          "hunger": 16,
+          "fun": 3,
+          "energy": 3,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sumo_natural",
+        "name": "Sumo natural",
+        "icon": "🧃",
+        "price": 4,
+        "fx": {
+          "hunger": 8,
+          "fun": 3,
+          "energy": 2,
+          "health": 1
+        },
+        "category": "Bebidas",
+        "prep": 4
+      }
+    ]
+  },
+  {
+    "id": "padaria",
+    "name": "Padaria Dourada",
+    "city": "caos",
+    "style": "cafe",
+    "owned": true,
+    "menu": [
+      {
+        "id": "pao_frances",
+        "name": "Pão francês",
+        "icon": "🥖",
+        "price": 2,
+        "fx": {
+          "hunger": 10,
+          "fun": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pao_de_forma",
+        "name": "Pão de forma",
+        "icon": "🍞",
+        "price": 2,
+        "fx": {
+          "hunger": 12,
+          "fun": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pao_integral",
+        "name": "Pão integral",
+        "icon": "🍞",
+        "price": 2,
+        "fx": {
+          "hunger": 12,
+          "fun": 1,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pao_de_centeio",
+        "name": "Pão de centeio",
+        "icon": "🍞",
+        "price": 4,
+        "fx": {
+          "hunger": 13,
+          "fun": 1,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "baguete",
+        "name": "Baguete",
+        "icon": "🥖",
+        "price": 4,
+        "fx": {
+          "hunger": 14,
+          "fun": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "broa_de_milho",
+        "name": "Broa de milho",
+        "icon": "🌽",
+        "price": 2,
+        "fx": {
+          "hunger": 12,
+          "fun": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pao_de_leite",
+        "name": "Pão de leite",
+        "icon": "🥛",
+        "price": 2,
+        "fx": {
+          "hunger": 11,
+          "fun": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pao_de_alho",
+        "name": "Pão de alho",
+        "icon": "🧄",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "croissant_de_manteiga",
+        "name": "Croissant de manteiga",
+        "icon": "🥐",
+        "price": 4,
+        "fx": {
+          "hunger": 13,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "croissant_de_chocolate",
+        "name": "Croissant de chocolate",
+        "icon": "🥐",
+        "price": 4,
+        "fx": {
+          "hunger": 13,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pastel_de_nata",
+        "name": "Pastel de nata",
+        "icon": "🥧",
+        "price": 2,
+        "fx": {
+          "hunger": 10,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bolo_rei_fatia",
+        "name": "Bolo-rei (fatia)",
+        "icon": "🎂",
+        "price": 6,
+        "fx": {
+          "hunger": 16,
+          "fun": 8
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sonho",
+        "name": "Sonho",
+        "icon": "🍩",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 7
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bola_de_berlim",
+        "name": "Bola de Berlim",
+        "icon": "🍩",
+        "price": 4,
+        "fx": {
+          "hunger": 13,
+          "fun": 7
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queque",
+        "name": "Queque",
+        "icon": "🧁",
+        "price": 2,
+        "fx": {
+          "hunger": 9,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "palmier",
+        "name": "Palmier",
+        "icon": "🥨",
+        "price": 2,
+        "fx": {
+          "hunger": 8,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "brioche",
+        "name": "Brioche",
+        "icon": "🥐",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pao_de_lo",
+        "name": "Pão de ló",
+        "icon": "🍰",
+        "price": 6,
+        "fx": {
+          "hunger": 14,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "torta_de_maca",
+        "name": "Torta de maçã",
+        "icon": "🥧",
+        "price": 6,
+        "fx": {
+          "hunger": 15,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "empada_de_frango",
+        "name": "Empada de frango",
+        "icon": "🥟",
+        "price": 4,
+        "fx": {
+          "hunger": 14,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "folhado_de_salsicha",
+        "name": "Folhado de salsicha",
+        "icon": "🥐",
+        "price": 4,
+        "fx": {
+          "hunger": 15,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "rissol_de_camarao",
+        "name": "Rissol de camarão",
+        "icon": "🥟",
+        "price": 4,
+        "fx": {
+          "hunger": 13,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bolo_de_arroz",
+        "name": "Bolo de arroz",
+        "icon": "🧁",
+        "price": 2,
+        "fx": {
+          "hunger": 9,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "biscoitos_de_aveia",
+        "name": "Biscoitos de aveia",
+        "icon": "🍪",
+        "price": 2,
+        "fx": {
+          "hunger": 8,
+          "fun": 3,
+          "energy": 1,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "donut_de_acucar",
+        "name": "Donut de açúcar",
+        "icon": "🍩",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      }
+    ]
+  },
+  {
+    "id": "grelhados",
+    "name": "Grelhados do Cais",
+    "city": "porto",
+    "style": "canteen",
+    "owned": true,
+    "menu": [
+      {
+        "id": "sardinha_grelhada",
+        "name": "Sardinha grelhada",
+        "icon": "🐟",
+        "price": 12,
+        "fx": {
+          "hunger": 28,
+          "fun": 3,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "dourada_grelhada",
+        "name": "Dourada grelhada",
+        "icon": "🐠",
+        "price": 18,
+        "fx": {
+          "hunger": 34,
+          "fun": 4,
+          "energy": 1,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "robalo_grelhado",
+        "name": "Robalo grelhado",
+        "icon": "🐟",
+        "price": 18,
+        "fx": {
+          "hunger": 34,
+          "fun": 4,
+          "energy": 1,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "salmao_grelhado",
+        "name": "Salmão grelhado",
+        "icon": "🍣",
+        "price": 20,
+        "fx": {
+          "hunger": 36,
+          "fun": 5,
+          "energy": 1,
+          "health": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "atum_grelhado",
+        "name": "Atum grelhado",
+        "icon": "🐠",
+        "price": 24,
+        "fx": {
+          "hunger": 38,
+          "fun": 5,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "polvo_grelhado",
+        "name": "Polvo grelhado",
+        "icon": "🐙",
+        "price": 28,
+        "fx": {
+          "hunger": 36,
+          "fun": 6,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "lulas_grelhadas",
+        "name": "Lulas grelhadas",
+        "icon": "🦑",
+        "price": 18,
+        "fx": {
+          "hunger": 30,
+          "fun": 4,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "camarao_grelhado",
+        "name": "Camarão grelhado",
+        "icon": "🍤",
+        "price": 22,
+        "fx": {
+          "hunger": 28,
+          "fun": 6,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "gambas_ao_alho",
+        "name": "Gambas ao alho",
+        "icon": "🍤",
+        "price": 24,
+        "fx": {
+          "hunger": 28,
+          "fun": 7,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "lagosta_grelhada",
+        "name": "Lagosta grelhada",
+        "icon": "🦞",
+        "price": 56,
+        "fx": {
+          "hunger": 44,
+          "fun": 10,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "espetada_de_peixe",
+        "name": "Espetada de peixe",
+        "icon": "🍢",
+        "price": 16,
+        "fx": {
+          "hunger": 30,
+          "fun": 4,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "espetada_de_marisco",
+        "name": "Espetada de marisco",
+        "icon": "🍢",
+        "price": 26,
+        "fx": {
+          "hunger": 34,
+          "fun": 6,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "arroz_de_marisco",
+        "name": "Arroz de marisco",
+        "icon": "🍚",
+        "price": 30,
+        "fx": {
+          "hunger": 48,
+          "fun": 7,
+          "energy": 2,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "caldeirada",
+        "name": "Caldeirada",
+        "icon": "🍲",
+        "price": 28,
+        "fx": {
+          "hunger": 46,
+          "fun": 6,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bacalhau_assado",
+        "name": "Bacalhau assado",
+        "icon": "🐟",
+        "price": 32,
+        "fx": {
+          "hunger": 42,
+          "fun": 6,
+          "energy": 2,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pescada_frita",
+        "name": "Pescada frita",
+        "icon": "🐟",
+        "price": 16,
+        "fx": {
+          "hunger": 30,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "filetes_de_pescada",
+        "name": "Filetes de pescada",
+        "icon": "🍤",
+        "price": 14,
+        "fx": {
+          "hunger": 28,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bife_de_atum",
+        "name": "Bife de atum",
+        "icon": "🥩",
+        "price": 26,
+        "fx": {
+          "hunger": 38,
+          "fun": 5,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "salada_de_polvo",
+        "name": "Salada de polvo",
+        "icon": "🥗",
+        "price": 22,
+        "fx": {
+          "hunger": 26,
+          "fun": 5,
+          "energy": 1,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "ameijoas_a_bulhao_pato",
+        "name": "Amêijoas à Bulhão Pato",
+        "icon": "🦪",
+        "price": 26,
+        "fx": {
+          "hunger": 24,
+          "fun": 7,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "mexilhoes",
+        "name": "Mexilhões",
+        "icon": "🦪",
+        "price": 16,
+        "fx": {
+          "hunger": 20,
+          "fun": 4,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "batata_cozida",
+        "name": "Batata cozida",
+        "icon": "🥔",
+        "price": 4,
+        "fx": {
+          "hunger": 14
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "salada_mista",
+        "name": "Salada mista",
+        "icon": "🥗",
+        "price": 6,
+        "fx": {
+          "hunger": 12,
+          "fun": 1,
+          "energy": 1,
+          "health": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "vinho_verde",
+        "name": "Vinho verde",
+        "icon": "🍷",
+        "price": 10,
+        "fx": {
+          "fun": 10,
+          "energy": -2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pudim",
+        "name": "Pudim",
+        "icon": "🍮",
+        "price": 6,
+        "fx": {
+          "hunger": 12,
+          "fun": 8
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "gelado_de_limao",
+        "name": "Gelado de limão",
+        "icon": "🍨",
+        "price": 6,
+        "fx": {
+          "hunger": 6,
+          "fun": 8
+        },
+        "category": "Refeições",
+        "prep": 4
+      }
+    ]
+  },
+  {
+    "id": "queijaria",
+    "name": "Queijaria da Serra",
+    "city": "serra",
+    "style": "rustic",
+    "owned": true,
+    "menu": [
+      {
+        "id": "queijo_fresco",
+        "name": "Queijo fresco",
+        "icon": "🧀",
+        "price": 8,
+        "fx": {
+          "hunger": 16,
+          "fun": 2,
+          "energy": 1,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_curado",
+        "name": "Queijo curado",
+        "icon": "🧀",
+        "price": 14,
+        "fx": {
+          "hunger": 20,
+          "fun": 3,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_de_cabra",
+        "name": "Queijo de cabra",
+        "icon": "🧀",
+        "price": 16,
+        "fx": {
+          "hunger": 20,
+          "fun": 4,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_de_ovelha",
+        "name": "Queijo de ovelha",
+        "icon": "🧀",
+        "price": 18,
+        "fx": {
+          "hunger": 22,
+          "fun": 4,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_da_serra",
+        "name": "Queijo da serra",
+        "icon": "🧀",
+        "price": 24,
+        "fx": {
+          "hunger": 26,
+          "fun": 6,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "requeijao",
+        "name": "Requeijão",
+        "icon": "🥣",
+        "price": 6,
+        "fx": {
+          "hunger": 12,
+          "fun": 2,
+          "energy": 1,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_azul",
+        "name": "Queijo azul",
+        "icon": "🧀",
+        "price": 18,
+        "fx": {
+          "hunger": 18,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_com_ervas",
+        "name": "Queijo com ervas",
+        "icon": "🌿",
+        "price": 16,
+        "fx": {
+          "hunger": 19,
+          "fun": 4,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_fumado",
+        "name": "Queijo fumado",
+        "icon": "🧀",
+        "price": 18,
+        "fx": {
+          "hunger": 20,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_flamengo",
+        "name": "Queijo flamengo",
+        "icon": "🧀",
+        "price": 12,
+        "fx": {
+          "hunger": 18,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijo_de_leite_cru",
+        "name": "Queijo de leite cru",
+        "icon": "🧀",
+        "price": 22,
+        "fx": {
+          "hunger": 22,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "fondue_de_queijo",
+        "name": "Fondue de queijo",
+        "icon": "🫕",
+        "price": 28,
+        "fx": {
+          "hunger": 36,
+          "fun": 9,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "manteiga_artesanal",
+        "name": "Manteiga artesanal",
+        "icon": "🧈",
+        "price": 8,
+        "fx": {
+          "hunger": 8,
+          "fun": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "nata_fresca",
+        "name": "Nata fresca",
+        "icon": "🥛",
+        "price": 6,
+        "fx": {
+          "hunger": 6,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "iogurte_natural",
+        "name": "Iogurte natural",
+        "icon": "🥣",
+        "price": 4,
+        "fx": {
+          "hunger": 10,
+          "fun": 2,
+          "energy": 2,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "leite_fresco",
+        "name": "Leite fresco",
+        "icon": "🥛",
+        "price": 4,
+        "fx": {
+          "hunger": 9,
+          "fun": 1,
+          "energy": 3,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "leite_com_chocolate",
+        "name": "Leite com chocolate",
+        "icon": "🍫",
+        "price": 6,
+        "fx": {
+          "hunger": 10,
+          "fun": 4,
+          "energy": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pao_com_queijo",
+        "name": "Pão com queijo",
+        "icon": "🥪",
+        "price": 8,
+        "fx": {
+          "hunger": 24,
+          "fun": 3,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "tosta_mista",
+        "name": "Tosta mista",
+        "icon": "🥪",
+        "price": 8,
+        "fx": {
+          "hunger": 22,
+          "fun": 3,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "tabua_de_queijos",
+        "name": "Tábua de queijos",
+        "icon": "🧀",
+        "price": 36,
+        "fx": {
+          "hunger": 40,
+          "fun": 8,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "queijadas",
+        "name": "Queijadas",
+        "icon": "🥧",
+        "price": 6,
+        "fx": {
+          "hunger": 12,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "doce_de_abobora",
+        "name": "Doce de abóbora",
+        "icon": "🎃",
+        "price": 6,
+        "fx": {
+          "hunger": 8,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "mel_da_serra",
+        "name": "Mel da serra",
+        "icon": "🍯",
+        "price": 10,
+        "fx": {
+          "hunger": 8,
+          "fun": 4,
+          "energy": 3,
+          "health": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "compota_de_figo",
+        "name": "Compota de figo",
+        "icon": "🍯",
+        "price": 8,
+        "fx": {
+          "hunger": 8,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "presunto_da_serra",
+        "name": "Presunto da serra",
+        "icon": "🥓",
+        "price": 20,
+        "fx": {
+          "hunger": 22,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "enchidos_variados",
+        "name": "Enchidos variados",
+        "icon": "🌭",
+        "price": 18,
+        "fx": {
+          "hunger": 24,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      }
+    ]
+  },
+  {
+    "id": "cervejaria",
+    "name": "Cervejaria Artesanal",
+    "city": "serra",
+    "style": "cafe",
+    "owned": true,
+    "menu": [
+      {
+        "id": "cerveja_loira",
+        "name": "Cerveja loira",
+        "icon": "🍺",
+        "price": 6,
+        "fx": {
+          "hunger": 4,
+          "fun": 9,
+          "energy": -2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cerveja_preta",
+        "name": "Cerveja preta",
+        "icon": "🍺",
+        "price": 8,
+        "fx": {
+          "hunger": 5,
+          "fun": 9,
+          "energy": -3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cerveja_ipa",
+        "name": "Cerveja IPA",
+        "icon": "🍺",
+        "price": 10,
+        "fx": {
+          "hunger": 4,
+          "fun": 11,
+          "energy": -3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cerveja_de_trigo",
+        "name": "Cerveja de trigo",
+        "icon": "🍺",
+        "price": 8,
+        "fx": {
+          "hunger": 4,
+          "fun": 9,
+          "energy": -2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cerveja_sem_alcool",
+        "name": "Cerveja sem álcool",
+        "icon": "🍺",
+        "price": 4,
+        "fx": {
+          "hunger": 3,
+          "fun": 5,
+          "energy": 1
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "stout",
+        "name": "Stout",
+        "icon": "🍺",
+        "price": 10,
+        "fx": {
+          "hunger": 6,
+          "fun": 10,
+          "energy": -3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "lager",
+        "name": "Lager",
+        "icon": "🍺",
+        "price": 6,
+        "fx": {
+          "hunger": 4,
+          "fun": 8,
+          "energy": -2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "pilsen",
+        "name": "Pilsen",
+        "icon": "🍺",
+        "price": 6,
+        "fx": {
+          "hunger": 4,
+          "fun": 8,
+          "energy": -2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "red_ale",
+        "name": "Red ale",
+        "icon": "🍺",
+        "price": 10,
+        "fx": {
+          "hunger": 5,
+          "fun": 10,
+          "energy": -3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "cerveja_de_abobora",
+        "name": "Cerveja de abóbora",
+        "icon": "🎃",
+        "price": 10,
+        "fx": {
+          "hunger": 5,
+          "fun": 10,
+          "energy": -3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cerveja_de_mel",
+        "name": "Cerveja de mel",
+        "icon": "🍯",
+        "price": 10,
+        "fx": {
+          "hunger": 5,
+          "fun": 10,
+          "energy": -3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "imperial",
+        "name": "Imperial",
+        "icon": "🍺",
+        "price": 8,
+        "fx": {
+          "hunger": 5,
+          "fun": 9,
+          "energy": -2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "caneca_de_1_litro",
+        "name": "Caneca de 1 litro",
+        "icon": "🍻",
+        "price": 18,
+        "fx": {
+          "hunger": 9,
+          "fun": 16,
+          "energy": -6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "jarro_de_3_litros",
+        "name": "Jarro de 3 litros",
+        "icon": "🍻",
+        "price": 48,
+        "fx": {
+          "hunger": 15,
+          "fun": 30,
+          "energy": -12
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sidra",
+        "name": "Sidra",
+        "icon": "🍏",
+        "price": 8,
+        "fx": {
+          "hunger": 3,
+          "fun": 8,
+          "energy": -2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "hidromel",
+        "name": "Hidromel",
+        "icon": "🍯",
+        "price": 12,
+        "fx": {
+          "hunger": 3,
+          "fun": 11,
+          "energy": -3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "amendoins",
+        "name": "Amendoins",
+        "icon": "🥜",
+        "price": 2,
+        "fx": {
+          "hunger": 8,
+          "fun": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "tremocos",
+        "name": "Tremoços",
+        "icon": "🫘",
+        "price": 2,
+        "fx": {
+          "hunger": 6,
+          "fun": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pretzel",
+        "name": "Pretzel",
+        "icon": "🥨",
+        "price": 6,
+        "fx": {
+          "hunger": 12,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "tabua_de_enchidos",
+        "name": "Tábua de enchidos",
+        "icon": "🥓",
+        "price": 20,
+        "fx": {
+          "hunger": 32,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "batatas_fritas",
+        "name": "Batatas fritas",
+        "icon": "🍟",
+        "price": 4,
+        "fx": {
+          "hunger": 12,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "nachos",
+        "name": "Nachos",
+        "icon": "🫔",
+        "price": 8,
+        "fx": {
+          "hunger": 18,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "hamburguer_artesanal",
+        "name": "Hambúrguer artesanal",
+        "icon": "🍔",
+        "price": 16,
+        "fx": {
+          "hunger": 40,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "salsicha_alema",
+        "name": "Salsicha alemã",
+        "icon": "🌭",
+        "price": 12,
+        "fx": {
+          "hunger": 30,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "costeletas",
+        "name": "Costeletas",
+        "icon": "🍖",
+        "price": 22,
+        "fx": {
+          "hunger": 44,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "asinhas_de_frango",
+        "name": "Asinhas de frango",
+        "icon": "🍗",
+        "price": 12,
+        "fx": {
+          "hunger": 26,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      }
+    ]
+  },
+  {
+    "id": "foodbike",
+    "name": "Food Bike Neon",
+    "city": "neon",
+    "style": "canteen",
+    "owned": true,
+    "menu": [
+      {
+        "id": "tacos_neon",
+        "name": "Tacos neon",
+        "icon": "🌮",
+        "price": 8,
+        "fx": {
+          "hunger": 22,
+          "fun": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "smoothie_neon",
+        "name": "Smoothie neon",
+        "icon": "🥤",
+        "price": 8,
+        "fx": {
+          "hunger": 14,
+          "fun": 6,
+          "energy": 4,
+          "health": 1
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "acai_bowl",
+        "name": "Açaí bowl",
+        "icon": "🫐",
+        "price": 12,
+        "fx": {
+          "hunger": 24,
+          "fun": 5,
+          "energy": 3,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "poke_bowl",
+        "name": "Poke bowl",
+        "icon": "🥗",
+        "price": 16,
+        "fx": {
+          "hunger": 34,
+          "fun": 4,
+          "energy": 2,
+          "health": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sushi_roll",
+        "name": "Sushi roll",
+        "icon": "🍣",
+        "price": 14,
+        "fx": {
+          "hunger": 26,
+          "fun": 5,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "sushi_box",
+        "name": "Sushi box",
+        "icon": "🍱",
+        "price": 26,
+        "fx": {
+          "hunger": 44,
+          "fun": 7,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "gyoza",
+        "name": "Gyoza",
+        "icon": "🥟",
+        "price": 10,
+        "fx": {
+          "hunger": 20,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "ramen_instantaneo",
+        "name": "Ramen instantâneo",
+        "icon": "🍜",
+        "price": 12,
+        "fx": {
+          "hunger": 36,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "hot_dog_vegano",
+        "name": "Hot-dog vegano",
+        "icon": "🌭",
+        "price": 10,
+        "fx": {
+          "hunger": 26,
+          "fun": 3,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "burger_vegano",
+        "name": "Burger vegano",
+        "icon": "🍔",
+        "price": 12,
+        "fx": {
+          "hunger": 32,
+          "fun": 4,
+          "energy": 1,
+          "health": 2
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "wrap_vegano",
+        "name": "Wrap vegano",
+        "icon": "🌯",
+        "price": 10,
+        "fx": {
+          "hunger": 28,
+          "fun": 3,
+          "energy": 1,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pad_thai",
+        "name": "Pad thai",
+        "icon": "🍜",
+        "price": 14,
+        "fx": {
+          "hunger": 38,
+          "fun": 5,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bubble_tea",
+        "name": "Bubble tea",
+        "icon": "🧋",
+        "price": 8,
+        "fx": {
+          "hunger": 10,
+          "fun": 9,
+          "energy": 2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "matcha_latte",
+        "name": "Matcha latte",
+        "icon": "🍵",
+        "price": 8,
+        "fx": {
+          "hunger": 6,
+          "fun": 5,
+          "energy": 6,
+          "health": 2
+        },
+        "category": "Bebidas",
+        "prep": 4
+      },
+      {
+        "id": "kombucha",
+        "name": "Kombucha",
+        "icon": "🫙",
+        "price": 8,
+        "fx": {
+          "hunger": 4,
+          "fun": 4,
+          "energy": 3,
+          "health": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "cafe_gelado",
+        "name": "Café gelado",
+        "icon": "🧊",
+        "price": 6,
+        "fx": {
+          "hunger": 1,
+          "fun": 3,
+          "energy": 9
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "energy_drink_neon",
+        "name": "Energy drink neon",
+        "icon": "⚡",
+        "price": 6,
+        "fx": {
+          "fun": 3,
+          "energy": 14,
+          "health": -1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pop_de_gelo",
+        "name": "Pop de gelo",
+        "icon": "🍧",
+        "price": 4,
+        "fx": {
+          "hunger": 4,
+          "fun": 7
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "mochi",
+        "name": "Mochi",
+        "icon": "🍡",
+        "price": 6,
+        "fx": {
+          "hunger": 8,
+          "fun": 7
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "crepe_doce",
+        "name": "Crepe doce",
+        "icon": "🥞",
+        "price": 8,
+        "fx": {
+          "hunger": 14,
+          "fun": 6,
+          "energy": 1
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "churros_neon",
+        "name": "Churros neon",
+        "icon": "🍩",
+        "price": 6,
+        "fx": {
+          "hunger": 12,
+          "fun": 6
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "bolinhas_de_queijo",
+        "name": "Bolinhas de queijo",
+        "icon": "🧀",
+        "price": 8,
+        "fx": {
+          "hunger": 16,
+          "fun": 4
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "salada_arco_iris",
+        "name": "Salada arco-íris",
+        "icon": "🥗",
+        "price": 10,
+        "fx": {
+          "hunger": 14,
+          "fun": 3,
+          "energy": 2,
+          "health": 5
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "pastel_de_feijao",
+        "name": "Pastel de feijão",
+        "icon": "🥟",
+        "price": 6,
+        "fx": {
+          "hunger": 14,
+          "fun": 3
+        },
+        "category": "Refeições",
+        "prep": 4
+      },
+      {
+        "id": "limonada_neon",
+        "name": "Limonada neon",
+        "icon": "🍋",
+        "price": 6,
+        "fx": {
+          "hunger": 8,
+          "fun": 5,
+          "energy": 3
+        },
+        "category": "Bebidas",
+        "prep": 4
+      }
+    ]
+  }
+]

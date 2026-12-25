@@ -1,0 +1,16 @@
+export type BankTier = {id:string;name:string;cap:number;upgradeFee:number};
+export type BankAccount = {code:string;tier:string;extra?:number;status?:string;openedAt?:number;cardIssuedAt?:number|null;expiresDay?:number;lastDecayDay?:number;[key:string]:unknown};
+export const BANK_ACCOUNT_TIERS: BankTier[];
+export const BANK_ACCOUNT_DAYS:number;
+export const BANK_EXPIRED_DAILY_LOSS:number;
+export function bankTier(id:string|undefined):BankTier;
+export function bankCap(account:BankAccount|null|undefined):number;
+export function bankExpired(account:BankAccount|null|undefined,day:number):boolean;
+export function openBankAccount(input:{code:string;day?:number;now?:number}):BankAccount;
+export function nextBankUpgrade(account:BankAccount|null|undefined):{name:string;fee:number;cap:number;tier:string;extra:number};
+export function upgradeBankAccount(account:BankAccount|null|undefined,money:number,balance:number,day:number):{account?:BankAccount;fee?:number;cap?:number;error?:string};
+export function depositToBank(account:BankAccount|null|undefined,balance:number,amount:number,day:number):{amount?:number;balance?:number;error?:string};
+export function withdrawFromBank(account:BankAccount|null|undefined,balance:number,amount:number,day:number):{amount?:number;balance?:number;error?:string};
+export function renewBankAccount(account:BankAccount|null|undefined,day:number):{account?:BankAccount;error?:string};
+export function applyExpiredBankLoss(account:BankAccount|null|undefined,balance:number,day:number):{account:BankAccount|null|undefined;balance:number;days:number;loss:number};
+export function preserveLegacyBankTier(account:BankAccount|null|undefined,balance:number):BankAccount|null;

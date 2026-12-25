@@ -1,0 +1,1 @@
+export const MUNICIPAL_CELL:number;export const MUNICIPAL_PROFILES:Record<string,any>;export function municipalProfile(id?:string):any;export function municipalLayout(id?:string):any;export function municipalNav(layout:any):any;

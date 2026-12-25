@@ -1,0 +1,21 @@
+// 9.5 — tipos da burocracia dos terrenos (implementação em bureaucracy95.mjs).
+export type PermitStepDef = { id: string; name: string; icon: string; tier: number; feePct: number; wait: [number, number] };
+export const PERMIT_STEPS: PermitStepDef[];
+export const PERMIT_REJECTIONS: string[];
+export const PERMIT_VALID_DAYS: number;
+export const OFFICE_OPEN_H: number;
+export const OFFICE_CLOSE_H: number;
+export function permitTier(price: number): number;
+export function permitTierLabel(tier: number): string;
+export function permitStepsFor(lot: { price?: number } | null | undefined): PermitStepDef[];
+export function permitFeeFor(lot: { price?: number } | null | undefined, step: PermitStepDef, refile?: boolean): number;
+export function permitTotalFees(lot: { price?: number } | null | undefined): number;
+export function permitEstimatedDays(lot: { price?: number } | null | undefined): number;
+export function permitRejectChance(lot: { price?: number } | null | undefined): number;
+export function permitRnd(seed: string): number;
+export function permitRollWait(lot: { id?: string; price?: number } | null | undefined, p: { step: number; startedDay: number; attempts: number }): number;
+export function permitRollReject(lot: { id?: string; price?: number } | null | undefined, p: { step: number; startedDay: number; attempts: number }): boolean;
+export function permitRejectionReason(lot: { id?: string } | null | undefined, p: { step: number; attempts: number }): string;
+export function permitOfficeStatus(day: number, minute: number): { open: boolean; reason: string };
+export function newPermit(lotId: string, day: number): { lotId: string; startedDay: number; step: number; phase: "submit"; readyDay: number; attempts: number; refile: boolean; paid: number };
+export function permitExpired(p: { phase?: string; expiresDay?: number } | null | undefined, day: number): boolean;

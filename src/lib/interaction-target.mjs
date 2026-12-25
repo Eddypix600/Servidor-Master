@@ -1,0 +1,2 @@
+/** People outrank nested areas; containment alone must never hide a nearby conversation. */
+export function pickInteractionTarget(candidates){let best=null;for(const c of candidates){if(!Number.isFinite(c.distance)||c.distance<0)continue;const rank=c.target.kind==='npc'||c.target.kind==='player'?0:c.target.kind==='lot'?1:2;const b=best;if(!b||rank<b.rank||(rank===b.rank&&(c.distance<b.distance-1e-6||(Math.abs(c.distance-b.distance)<=1e-6&&(c.area??Infinity)<b.area))))best={target:c.target,rank,distance:c.distance,area:c.area??Infinity};}return best?.target??null;}

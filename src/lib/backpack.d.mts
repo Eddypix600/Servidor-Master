@@ -1,0 +1,44 @@
+// Tipos do sistema de mochilas 8.8 (implementação em backpack.mjs).
+export type BagFx = { hunger?: number; energy?: number; health?: number; fun?: number };
+export type BagLook = { body: string; bodyDark: string; strap: string; buckle: string; accent: string; shape: string };
+export type Backpack = { id: string; name: string; icon: string; price: number; capacity: number; tier: number; desc: string; look: BagLook };
+export type CarriedKind = 'comida' | 'bebida' | 'medicamento' | 'utilidade';
+export type CarriedItem = { id: string; name: string; icon: string; kind: CarriedKind; slot: number; price: number; fx: BagFx; desc: string };
+export type BagEntry = { id: string; qty: number; name?: string; icon?: string; kind?: CarriedKind; slot?: number; price?: number; fx?: BagFx; desc?: string };
+export type Bag = { model: string; items: BagEntry[]; owned: string[] };
+
+export const BAG_SLOTS_MAX: number;
+export const BACKPACKS: Backpack[];
+export const DEFAULT_BACKPACK_ID: string;
+export const CARRIED: CarriedItem[];
+export const CARRIED_KINDS: { id: CarriedKind; name: string; icon: string }[];
+export type CarryShop = { title: string; icon: string; markup: number; max: number; open: [number, number]; items: string[]; desc: string };
+export const CARRY_SHOPS: Record<string, CarryShop>;
+export const CARRY_SHOP_KINDS: string[];
+export const CUSTOM_PREFIX: string;
+export function carriedFromProduct(product: { id?: string; name?: string; icon?: string; fx?: BagFx; retail?: number; price?: number } | null | undefined): (CarriedItem & { custom: true }) | null;
+export function bagSpecOf(entry: BagEntry | null | undefined): (CarriedItem & { custom?: boolean }) | undefined;
+
+export function backpackById(id: string): Backpack;
+export function backpackUpgradesFrom(id: string): Backpack[];
+export function carriedById(id: string): CarriedItem | undefined;
+export function carriedOfKind(kind: CarriedKind): CarriedItem[];
+export function kindName(kind: string): string;
+export function kindIcon(kind: string): string;
+export function fxTextOf(fx: BagFx | undefined): string;
+export function freshBag(): Bag;
+export function sanitizeBag(raw: unknown): Bag;
+export function migrateBagFromGear(gearPackLevel?: number): Bag;
+export function bagModel(bag: Bag | undefined): Backpack;
+export function bagCapacity(bag: Bag | undefined): number;
+export function bagUsed(bag: Bag | undefined, extraUnits?: number): number;
+export function bagFree(bag: Bag | undefined, extraUnits?: number): number;
+export function bagCount(bag: Bag | undefined, itemId: string): number;
+export function bagAdd(bag: Bag | undefined, itemId: string, qty?: number, extraUnits?: number, customSpec?: (CarriedItem & { custom: true }) | null): { bag: Bag; added: number; full: boolean };
+export function bagRemove(bag: Bag | undefined, itemId: string, qty?: number): { bag: Bag; removed: number };
+export function bagEquip(bag: Bag | undefined, modelId: string): { bag: Bag; ok: boolean; reason: string };
+export function bagBuyModel(bag: Bag | undefined, modelId: string, money: number): { bag: Bag; ok: boolean; cost: number; reason: string };
+export function carryCatalog(kind: string): { title: string; icon: string; items: (CarriedItem & { price: number })[]; max: number; desc: string; open: [number, number] };
+export function shopSellsItem(kind: string, itemId: string): boolean;
+export function shopsWithItem(itemId: string): string[];
+export function shopMaxBuy(kind: string): number;

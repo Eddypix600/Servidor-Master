@@ -1,0 +1,1 @@
+export const RESTAURANTS:any[];export const RESTAURANT_CELL:number;export function restaurantProfile(id:string):any;export function restaurantMenu(id:string):any[];export function restaurantLayout(id?:string):any;export function restaurantPath(l:any,from:any,to:any):any[];

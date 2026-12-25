@@ -1,0 +1,472 @@
+{
+  "place:caos:casa": {
+    "city": "caos",
+    "id": "casa",
+    "x": -135.4,
+    "z": -128.9,
+    "radius": 10
+  },
+  "place:caos:bairro": {
+    "city": "caos",
+    "id": "bairro",
+    "x": -20,
+    "z": -19.5,
+    "radius": 13
+  },
+  "lot:casa_caos_1": {
+    "city": "caos",
+    "id": "casa_caos_1",
+    "x": -100.19999694824219,
+    "z": -87.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_2": {
+    "city": "caos",
+    "id": "casa_caos_2",
+    "x": -147.4,
+    "z": -87.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_3": {
+    "city": "caos",
+    "id": "casa_caos_3",
+    "x": -174,
+    "z": -87.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_4": {
+    "city": "caos",
+    "id": "casa_caos_4",
+    "x": -24,
+    "z": -87.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_5": {
+    "city": "caos",
+    "id": "casa_caos_5",
+    "x": -42.1,
+    "z": -127.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_6": {
+    "city": "caos",
+    "id": "casa_caos_6",
+    "x": -158,
+    "z": -127.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_7": {
+    "city": "caos",
+    "id": "casa_caos_7",
+    "x": -160,
+    "z": -62.5,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_8": {
+    "city": "caos",
+    "id": "casa_caos_8",
+    "x": -22,
+    "z": -127.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_9": {
+    "city": "caos",
+    "id": "casa_caos_9",
+    "x": 185.4,
+    "z": -182.6,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_10": {
+    "city": "caos",
+    "id": "casa_caos_10",
+    "x": 185.4,
+    "z": -167.6,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_11": {
+    "city": "caos",
+    "id": "casa_caos_11",
+    "x": -172.6,
+    "z": 140.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_12": {
+    "city": "caos",
+    "id": "casa_caos_12",
+    "x": -142.6,
+    "z": 140.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_13": {
+    "city": "caos",
+    "id": "casa_caos_13",
+    "x": -172.6,
+    "z": 155.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_14": {
+    "city": "caos",
+    "id": "casa_caos_14",
+    "x": 150.4,
+    "z": 140.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_caos_15": {
+    "city": "caos",
+    "id": "casa_caos_15",
+    "x": 180.4,
+    "z": 140.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_1": {
+    "city": "porto",
+    "id": "casa_porto_1",
+    "x": -113.4,
+    "z": 81.1,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_2": {
+    "city": "porto",
+    "id": "casa_porto_2",
+    "x": -73.4,
+    "z": 81.1,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_3": {
+    "city": "porto",
+    "id": "casa_porto_3",
+    "x": -78,
+    "z": 146.5,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_4": {
+    "city": "porto",
+    "id": "casa_porto_4",
+    "x": -126,
+    "z": 146.5,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_5": {
+    "city": "porto",
+    "id": "casa_porto_5",
+    "x": -153.4,
+    "z": 81.1,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_6": {
+    "city": "porto",
+    "id": "casa_porto_6",
+    "x": -46.6,
+    "z": 81.1,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_7": {
+    "city": "porto",
+    "id": "casa_porto_7",
+    "x": -153.4,
+    "z": 146.5,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_8": {
+    "city": "porto",
+    "id": "casa_porto_8",
+    "x": -174,
+    "z": 81.1,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_9": {
+    "city": "porto",
+    "id": "casa_porto_9",
+    "x": -19.1,
+    "z": -182.6,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_10": {
+    "city": "porto",
+    "id": "casa_porto_10",
+    "x": -44.1,
+    "z": -89.1,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_11": {
+    "city": "porto",
+    "id": "casa_porto_11",
+    "x": -124.1,
+    "z": -39.1,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_12": {
+    "city": "porto",
+    "id": "casa_porto_12",
+    "x": 180.9,
+    "z": -182.6,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_13": {
+    "city": "porto",
+    "id": "casa_porto_13",
+    "x": 41.4,
+    "z": 36.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_porto_14": {
+    "city": "porto",
+    "id": "casa_porto_14",
+    "x": 31.4,
+    "z": 51.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_1": {
+    "city": "serra",
+    "id": "casa_serra_1",
+    "x": -87.1,
+    "z": -67.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_2": {
+    "city": "serra",
+    "id": "casa_serra_2",
+    "x": -128,
+    "z": -67.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_3": {
+    "city": "serra",
+    "id": "casa_serra_3",
+    "x": -144,
+    "z": -112.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_4": {
+    "city": "serra",
+    "id": "casa_serra_4",
+    "x": -150,
+    "z": -67.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_5": {
+    "city": "serra",
+    "id": "casa_serra_5",
+    "x": -166,
+    "z": -112.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_6": {
+    "city": "serra",
+    "id": "casa_serra_6",
+    "x": -37.1,
+    "z": -67.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_7": {
+    "city": "serra",
+    "id": "casa_serra_7",
+    "x": -172,
+    "z": -67.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_8": {
+    "city": "serra",
+    "id": "casa_serra_8",
+    "x": -188,
+    "z": -112.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_9": {
+    "city": "serra",
+    "id": "casa_serra_9",
+    "x": 180.4,
+    "z": -137.6,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_10": {
+    "city": "serra",
+    "id": "casa_serra_10",
+    "x": 80.4,
+    "z": -162.6,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_11": {
+    "city": "serra",
+    "id": "casa_serra_11",
+    "x": -187.6,
+    "z": 170.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_12": {
+    "city": "serra",
+    "id": "casa_serra_12",
+    "x": -157.6,
+    "z": 170.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_13": {
+    "city": "serra",
+    "id": "casa_serra_13",
+    "x": 130.4,
+    "z": 21.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_14": {
+    "city": "serra",
+    "id": "casa_serra_14",
+    "x": 31.4,
+    "z": 21.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_serra_15": {
+    "city": "serra",
+    "id": "casa_serra_15",
+    "x": 180.4,
+    "z": 170.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_1": {
+    "city": "neon",
+    "id": "casa_neon_1",
+    "x": -86.1,
+    "z": -108.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_2": {
+    "city": "neon",
+    "id": "casa_neon_2",
+    "x": -126,
+    "z": -108.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_3": {
+    "city": "neon",
+    "id": "casa_neon_3",
+    "x": -86.1,
+    "z": -58.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_4": {
+    "city": "neon",
+    "id": "casa_neon_4",
+    "x": -86.1,
+    "z": -158.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_5": {
+    "city": "neon",
+    "id": "casa_neon_5",
+    "x": -163.9,
+    "z": -108.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_6": {
+    "city": "neon",
+    "id": "casa_neon_6",
+    "x": -36.1,
+    "z": -108.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_7": {
+    "city": "neon",
+    "id": "casa_neon_7",
+    "x": -126,
+    "z": -158.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_8": {
+    "city": "neon",
+    "id": "casa_neon_8",
+    "x": -66,
+    "z": -158.9,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_9": {
+    "city": "neon",
+    "id": "casa_neon_9",
+    "x": 181.4,
+    "z": -182.6,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_10": {
+    "city": "neon",
+    "id": "casa_neon_10",
+    "x": -172.6,
+    "z": 171.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_11": {
+    "city": "neon",
+    "id": "casa_neon_11",
+    "x": -172.6,
+    "z": 186.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_12": {
+    "city": "neon",
+    "id": "casa_neon_12",
+    "x": 181.4,
+    "z": 171.4,
+    "radius": 8,
+    "owned": true
+  },
+  "lot:casa_neon_13": {
+    "city": "neon",
+    "id": "casa_neon_13",
+    "x": 181.4,
+    "z": 186.4,
+    "radius": 8,
+    "owned": true
+  }
+}

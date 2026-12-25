@@ -1,0 +1,1 @@
+export function gamingNav(l:any):any;export function createGamingFlow(l:any):any;export function reserveGaming(w:any,id:string):boolean;export function releaseGaming(w:any):void;export function stepGaming(w:any,dt:number,player?:any,paused?:boolean):void;

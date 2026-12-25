@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mansion_caos",
+    "city": "caos",
+    "name": "Palácio Aurora",
+    "style": "Art déco · mármore e ouro",
+    "x": -26,
+    "z": 142,
+    "w": 26,
+    "d": 20,
+    "h": 10,
+    "accent": "#b48b42",
+    "wall": "#e8ddc8",
+    "floor": "#d8cebc",
+    "garden": "#4a7652",
+    "price": 360000,
+    "entry": 150,
+    "guide": "Amélia",
+    "staff": [
+      "Duarte · mordomo",
+      "Inês · curadora",
+      "Rosa · governanta",
+      "Dário · jardineiro"
+    ]
+  },
+  {
+    "id": "mansion_porto",
+    "city": "porto",
+    "name": "Villa das Marés",
+    "style": "Palacete costeiro · azulejos e pérola",
+    "x": 26,
+    "z": -84,
+    "w": 26,
+    "d": 20,
+    "h": 9,
+    "accent": "#397d99",
+    "wall": "#e3ece7",
+    "floor": "#d4dcd4",
+    "garden": "#598b73",
+    "price": 420000,
+    "entry": 180,
+    "guide": "Tomás",
+    "staff": [
+      "Lídia · mordoma",
+      "Íris · curadora",
+      "Celina · governanta",
+      "Bento · jardineiro"
+    ]
+  },
+  {
+    "id": "mansion_serra",
+    "city": "serra",
+    "name": "Solar dos Cedros",
+    "style": "Solar de montanha · madeira e pedra",
+    "x": 176,
+    "z": -36,
+    "w": 26,
+    "d": 20,
+    "h": 10,
+    "accent": "#8d573f",
+    "wall": "#e0d1bd",
+    "floor": "#a99274",
+    "garden": "#45654e",
+    "price": 320000,
+    "entry": 120,
+    "guide": "Leonor",
+    "staff": [
+      "Raul · mordomo",
+      "Eva · curadora",
+      "Graça · governanta",
+      "Álvaro · jardineiro"
+    ]
+  },
+  {
+    "id": "mansion_neon",
+    "city": "neon",
+    "name": "Mansão Prisma",
+    "style": "Luxo contemporâneo · vidro e arte luminosa",
+    "x": 124,
+    "z": -22,
+    "w": 24,
+    "d": 18,
+    "h": 12,
+    "accent": "#7964bc",
+    "wall": "#d8dce9",
+    "floor": "#a8b6c8",
+    "garden": "#476e69",
+    "price": 650000,
+    "entry": 220,
+    "guide": "Alex",
+    "staff": [
+      "Noa · mordomo",
+      "Luz · curadora",
+      "Cris · governanta",
+      "Renato · jardineiro"
+    ]
+  }
+]

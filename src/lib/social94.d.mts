@@ -1,0 +1,40 @@
+// 9.4 — tipos da amizade/contactos/encontros (implementação em social94.mjs).
+export type PlayerVitals = { health?: number; hunger?: number; energy?: number; fun?: number };
+export type VitalRow = { key: 'health' | 'hunger' | 'energy' | 'fun'; icon: string; label: string; value: number | null; tone: 'good' | 'meh' | 'bad' | 'unknown'; text: string };
+export type FriendEntry = { id: string; name: string; online?: boolean; city?: string; vitals?: PlayerVitals | null };
+export type SavedContact = { id: string; name: string; at?: number };
+export type FriendRequest = { fromId?: string; toId?: string; name?: string; at?: number };
+export type SocialPerson = {
+  id: string; name: string; friend: boolean; saved: boolean; online: boolean; nearby?: boolean;
+  city?: string; requestIn: boolean; requestOut: boolean; vitals?: PlayerVitals | null; at?: number;
+  state?: 'friend' | 'in' | 'out' | 'none';
+};
+export type MeetupEntry = { id: string; withId: string; withName: string; city: string; placeId: string; placeName: string; x: number; z: number; status: 'accepted' | 'done'; at?: number; day?: number };
+export type MeetupInvite = { id: string; fromId: string; fromName: string; city: string; placeId: string; placeName: string; x: number; z: number; at: number };
+export type MeetupPlace = { id: string; name: string; kind: string; icon?: string; x: number; z: number };
+
+export function clampVital(value: unknown): number | null;
+export function normaliseVitals(raw: unknown): PlayerVitals | null;
+export const VITALS_ROWS: { key: 'health' | 'hunger' | 'energy' | 'fun'; icon: string; label: string }[];
+export function vitalsRows(raw: unknown): VitalRow[];
+export function vitalTone(value: unknown): 'good' | 'meh' | 'bad' | 'unknown';
+export function vitalsLine(raw: unknown): string;
+export function friendshipOf(input?: { friend?: boolean; requestIn?: boolean; requestOut?: boolean }): 'friend' | 'in' | 'out' | 'none';
+export function friendBadge(state: 'friend' | 'in' | 'out' | 'none'): { icon: string; label: string; hint: string };
+export function initialOf(name: unknown): string;
+export function foldName(value: unknown): string;
+export function groupLetter(name: unknown): string;
+export function mergeSocial(input?: { friends?: FriendEntry[]; contacts?: SavedContact[]; requestsIn?: FriendRequest[]; requestsOut?: FriendRequest[]; players?: { id: string; name: string; city?: string; vitals?: PlayerVitals | null }[] }): SocialPerson[];
+export function searchSocial(list: SocialPerson[], query: string): SocialPerson[];
+export function dropContact(contacts: SavedContact[], id: string): SavedContact[];
+export function requestCount(list: unknown[]): number;
+export function contactSubtitle(person: SocialPerson | null | undefined): string;
+export function cityNameShort(id: unknown): string;
+export const MEETUP_PLACE_KINDS: string[];
+export function meetupPlaces(places: MeetupPlace[]): MeetupPlace[];
+export function meetupPlaceName(places: MeetupPlace[], placeId: string): string;
+export const MEETUP_RADIUS: number;
+export function meetupMet(entry: { city?: string; x: number; z: number } | null | undefined, a: { city?: string; x: number; z: number } | null | undefined, b: { city?: string; x: number; z: number } | null | undefined): boolean;
+export function meetupReward(): { money: number; fame: number };
+export function meetupStatusText(m: MeetupEntry | null | undefined): string;
+export function pendingMeetups(list: MeetupEntry[]): MeetupEntry[];

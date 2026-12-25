@@ -1,0 +1,1 @@
+export function workplaceNav(l:any):any;export function createWorkplaceFlow(l:any,residents?:any):any;export function reserveWorkplace(w:any,id:string):boolean;export function releaseWorkplace(w:any):void;export function stepWorkplace(w:any,dt:number,player?:any,paused?:boolean):void;

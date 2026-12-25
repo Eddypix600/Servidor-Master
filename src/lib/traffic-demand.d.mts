@@ -1,0 +1,1 @@
+export function trafficDemand(day?:number,minute?:number):{weekday:number;hour:number;factor:number;label:string};export function trafficPool(base:number):number;export function applyTrafficDemand(cars:any[],base:number,day:number,minute:number,dt?:number,density?:number):number;

@@ -1,0 +1,1 @@
+export const WORKPLACE_SPECS={work_robot:{w:1.8,d:1.4,h:2.2},work_press:{w:1.8,d:1.4,h:2.2},work_conveyor:{w:2,d:1,h:.85},work_pallet:{w:1.6,d:1.2,h:1.25},work_rack:{w:1.8,d:.8,h:2.1},work_produce:{w:1.8,d:1,h:1.1},work_fish:{w:1.8,d:1,h:1.1},work_grocery:{w:1.8,d:.8,h:1.7},work_checkout:{w:2,d:1,h:1},work_printer:{w:.7,d:.65,h:1.15},work_tools:{w:1.8,d:.8,h:1.6}};

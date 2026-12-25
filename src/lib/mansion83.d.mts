@@ -1,0 +1,1 @@
+export const MANSIONS:any[];export const SERVICES83:Record<string,{title:string;cost:number}>;export function mansionOf(id:string):any;export function freshMansion83():any;export function sanitizeMansion83(raw:any):any;export function mansionAction83(state:any,request:any):any;export function applyMansionReceipt83(save:any,r:any):boolean;

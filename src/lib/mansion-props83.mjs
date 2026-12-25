@@ -1,0 +1,2 @@
+/** Envelopes físicos em metros do interior. Fonte única para modelos e navegação. */
+export const MANSION_PROPS83={m83_piano:{w:3.6,d:2.7,h:2.4},m83_vanity:{w:2.4,d:1.05,h:2.7},m83_bath:{w:3.2,d:1.7,h:1},m83_showcase:{w:1.7,d:1.2,h:2.1},m83_kitchen:{w:2.8,d:1.1,h:2.7},m83_servicecart:{w:1.3,d:.95,h:1.3},m83_luggage:{w:1.5,d:.95,h:.9},m83_clock:{w:.95,d:.8,h:3.1},m83_wine:{w:1.65,d:.9,h:2.4},m83_fireplace:{w:3.2,d:.9,h:2.7}};

@@ -1,0 +1,1 @@
+export function diningLayout(id:string,w?:any):any;export function createDiningWorld():any;export function diningRoom(w:any,id:string):any;export function diningSnapshot(w:any,id:string,pid:string):any;export function diningAction(w:any,id:string,pid:string,name:string,type:string,b?:any,now?:number):any;export function stepDining(w:any,dt:number,now?:number):void;

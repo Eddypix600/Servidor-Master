@@ -1,0 +1,5 @@
+export const SPORT_SOUND_KINDS=new Set(['hit','bounce','net','rim','post','floor','score','whistle']);
+export function emitSportSound(m,kind){if(!SPORT_SOUND_KINDS.has(kind))return;m.soundSeq=(m.soundSeq??0)+1;(m.soundEvents??=[]).push({seq:m.soundSeq,kind});if(m.soundEvents.length>24)m.soundEvents.splice(0,m.soundEvents.length-24);}
+// Primeiro snapshot é uma referência, nunca uma repetição dos sons passados.
+export function pendingSportSounds(events,cursor){const list=Array.isArray(events)?events.filter(e=>Number.isSafeInteger(e.seq)&&SPORT_SOUND_KINDS.has(e.kind)):[];const latest=list.reduce((s,e)=>Math.max(s,e.seq),cursor??0);if(cursor===null)return {cursor:latest,events:[]};return {cursor:latest,events:list.filter(e=>e.seq>cursor).slice(-4)};}
+export const CROWD_STYLES=Object.freeze({football:{tone:430,claps:[.16,.42,.68,1.02],length:1.8},volleyball:{tone:670,claps:[.08,.23,.59,.74],length:1.15},handball:{tone:330,claps:[.1,.46,.82],length:1.35},basketball5:{tone:510,claps:[.1,.28,.46,.86,1.04,1.22],length:1.6},basketball:{tone:540,claps:[.1,.28,.46,.86,1.04,1.22],length:1.6}});
